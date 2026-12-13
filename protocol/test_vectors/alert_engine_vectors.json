@@ -1,0 +1,1558 @@
+{
+  "version": 1,
+  "generated_by": "backend/app/alerts/generate_vectors.py",
+  "cases": [
+    {
+      "name": "hr_sustained_amber",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          },
+          "light": {
+            "center": 82.0,
+            "scale": 6.0,
+            "n": 200
+          },
+          "active": null
+        },
+        "spo2": {
+          "rest": {
+            "center": 97.5,
+            "scale": 0.8,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.3,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 120,
+          "activity": "REST",
+          "hr": {
+            "v": 66.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 65,
+          "activity": "REST",
+          "hr": {
+            "v": 78.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 119,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        },
+        {
+          "t": 178,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        },
+        {
+          "t": 179,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        }
+      ],
+      "events": [
+        {
+          "t": 179,
+          "metric": "hr",
+          "kind": "raised",
+          "level": "AMBER",
+          "rule": "baseline_deviation"
+        }
+      ]
+    },
+    {
+      "name": "hr_sustained_red",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          },
+          "light": {
+            "center": 82.0,
+            "scale": 6.0,
+            "n": 200
+          },
+          "active": null
+        },
+        "spo2": {
+          "rest": {
+            "center": 97.5,
+            "scale": 0.8,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.3,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 30,
+          "activity": "REST",
+          "hr": {
+            "v": 64.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 25,
+          "activity": "REST",
+          "hr": {
+            "v": 88.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 48,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        },
+        {
+          "t": 49,
+          "states": {
+            "hr": "RED",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "RED"
+        }
+      ],
+      "events": [
+        {
+          "t": 49,
+          "metric": "hr",
+          "kind": "raised",
+          "level": "RED",
+          "rule": "baseline_deviation"
+        }
+      ]
+    },
+    {
+      "name": "safety_net_without_baseline",
+      "monitoring": true,
+      "baseline": null,
+      "segments": [
+        {
+          "duration_s": 10,
+          "activity": "REST",
+          "hr": {
+            "v": 75.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.0,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 60,
+          "activity": "REST",
+          "hr": {
+            "v": 155.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.0,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 25,
+          "activity": "REST",
+          "hr": {
+            "v": 186.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.0,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 68,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        },
+        {
+          "t": 69,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        },
+        {
+          "t": 89,
+          "states": {
+            "hr": "RED",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "RED"
+        }
+      ],
+      "events": [
+        {
+          "t": 69,
+          "metric": "hr",
+          "kind": "raised",
+          "level": "AMBER",
+          "rule": "safety_net"
+        },
+        {
+          "t": 89,
+          "metric": "hr",
+          "kind": "escalated",
+          "level": "RED",
+          "rule": "safety_net"
+        }
+      ]
+    },
+    {
+      "name": "amber_hysteresis_hold_and_clear",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          },
+          "light": {
+            "center": 82.0,
+            "scale": 6.0,
+            "n": 200
+          },
+          "active": null
+        },
+        "spo2": {
+          "rest": {
+            "center": 97.5,
+            "scale": 0.8,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.3,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 60,
+          "activity": "REST",
+          "hr": {
+            "v": 78.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 70,
+          "activity": "REST",
+          "hr": {
+            "v": 75.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 65,
+          "activity": "REST",
+          "hr": {
+            "v": 72.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 59,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        },
+        {
+          "t": 129,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        },
+        {
+          "t": 188,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        },
+        {
+          "t": 189,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        }
+      ],
+      "events": [
+        {
+          "t": 59,
+          "metric": "hr",
+          "kind": "raised",
+          "level": "AMBER",
+          "rule": "baseline_deviation"
+        },
+        {
+          "t": 189,
+          "metric": "hr",
+          "kind": "resolved",
+          "level": "GREEN"
+        }
+      ]
+    },
+    {
+      "name": "unreliable_brief_hold_then_reset",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          },
+          "light": {
+            "center": 82.0,
+            "scale": 6.0,
+            "n": 200
+          },
+          "active": null
+        },
+        "spo2": {
+          "rest": {
+            "center": 97.5,
+            "scale": 0.8,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.3,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 60,
+          "activity": "REST",
+          "hr": {
+            "v": 78.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 15,
+          "activity": "REST",
+          "hr": {
+            "v": null,
+            "q": "NO_CONTACT"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 5,
+          "activity": "REST",
+          "hr": {
+            "v": 78.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 35,
+          "activity": "REST",
+          "hr": {
+            "v": null,
+            "q": "NO_CONTACT"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 10,
+          "activity": "REST",
+          "hr": {
+            "v": 65.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 70,
+          "states": {
+            "hr": "UNRELIABLE",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "UNRELIABLE"
+        },
+        {
+          "t": 76,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        },
+        {
+          "t": 110,
+          "states": {
+            "hr": "UNRELIABLE",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "UNRELIABLE"
+        },
+        {
+          "t": 116,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        }
+      ],
+      "events": [
+        {
+          "t": 59,
+          "metric": "hr",
+          "kind": "raised",
+          "level": "AMBER",
+          "rule": "baseline_deviation"
+        },
+        {
+          "t": 109,
+          "metric": "hr",
+          "kind": "resolved",
+          "level": "GREEN"
+        }
+      ]
+    },
+    {
+      "name": "stale_sample_timer_reset",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          },
+          "light": {
+            "center": 82.0,
+            "scale": 6.0,
+            "n": 200
+          },
+          "active": null
+        },
+        "spo2": {
+          "rest": {
+            "center": 97.5,
+            "scale": 0.8,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.3,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 40,
+          "activity": "REST",
+          "hr": {
+            "v": 78.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 30,
+          "activity": "REST",
+          "hr": {
+            "v": null,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 65,
+          "activity": "REST",
+          "hr": {
+            "v": 78.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 50,
+          "states": {
+            "hr": "UNRELIABLE",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "UNRELIABLE"
+        },
+        {
+          "t": 95,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        },
+        {
+          "t": 129,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        }
+      ],
+      "events": [
+        {
+          "t": 129,
+          "metric": "hr",
+          "kind": "raised",
+          "level": "AMBER",
+          "rule": "baseline_deviation"
+        }
+      ]
+    },
+    {
+      "name": "monitoring_degraded_and_recovery",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          },
+          "light": {
+            "center": 82.0,
+            "scale": 6.0,
+            "n": 200
+          },
+          "active": null
+        },
+        "spo2": {
+          "rest": {
+            "center": 97.5,
+            "scale": 0.8,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.3,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 125,
+          "activity": "REST",
+          "hr": {
+            "v": 66.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": null,
+            "q": "DISCONNECTED"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 10,
+          "activity": "REST",
+          "hr": {
+            "v": 66.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 118,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "UNRELIABLE",
+            "temp": "GREEN"
+          },
+          "overall": "UNRELIABLE"
+        },
+        {
+          "t": 119,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "UNRELIABLE",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        },
+        {
+          "t": 125,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        }
+      ],
+      "events": [
+        {
+          "t": 119,
+          "metric": "system",
+          "kind": "raised",
+          "level": "AMBER",
+          "rule": "monitoring_degraded"
+        },
+        {
+          "t": 125,
+          "metric": "system",
+          "kind": "resolved",
+          "level": "GREEN",
+          "rule": "monitoring_degraded"
+        }
+      ]
+    },
+    {
+      "name": "multi_sensor_persistence_halving",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          },
+          "light": {
+            "center": 82.0,
+            "scale": 6.0,
+            "n": 200
+          },
+          "active": null
+        },
+        "spo2": {
+          "rest": {
+            "center": 97.5,
+            "scale": 0.8,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.3,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 10,
+          "activity": "REST",
+          "hr": {
+            "v": 66.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 35,
+          "activity": "REST",
+          "hr": {
+            "v": 78.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 94.0,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 38,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        },
+        {
+          "t": 39,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "AMBER",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        }
+      ],
+      "events": [
+        {
+          "t": 39,
+          "metric": "hr",
+          "kind": "raised",
+          "level": "AMBER"
+        },
+        {
+          "t": 39,
+          "metric": "spo2",
+          "kind": "raised",
+          "level": "AMBER"
+        }
+      ]
+    },
+    {
+      "name": "persistent_amber_escalation",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          },
+          "light": {
+            "center": 82.0,
+            "scale": 6.0,
+            "n": 200
+          },
+          "active": null
+        },
+        "spo2": {
+          "rest": {
+            "center": 97.5,
+            "scale": 0.8,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.3,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 665,
+          "activity": "REST",
+          "hr": {
+            "v": 78.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 59,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        },
+        {
+          "t": 658,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        },
+        {
+          "t": 659,
+          "states": {
+            "hr": "RED",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "RED"
+        }
+      ],
+      "events": [
+        {
+          "t": 59,
+          "metric": "hr",
+          "kind": "raised",
+          "level": "AMBER",
+          "rule": "baseline_deviation"
+        },
+        {
+          "t": 659,
+          "metric": "hr",
+          "kind": "escalated",
+          "level": "RED",
+          "rule": "persistent_amber"
+        }
+      ]
+    },
+    {
+      "name": "red_to_amber_deescalation_to_green",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          },
+          "light": {
+            "center": 82.0,
+            "scale": 6.0,
+            "n": 200
+          },
+          "active": null
+        },
+        "spo2": {
+          "rest": {
+            "center": 97.5,
+            "scale": 0.8,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.3,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 20,
+          "activity": "REST",
+          "hr": {
+            "v": 88.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 125,
+          "activity": "REST",
+          "hr": {
+            "v": 64.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 19,
+          "states": {
+            "hr": "RED",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "RED"
+        },
+        {
+          "t": 78,
+          "states": {
+            "hr": "RED",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "RED"
+        },
+        {
+          "t": 79,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        },
+        {
+          "t": 138,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        },
+        {
+          "t": 139,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        }
+      ],
+      "events": [
+        {
+          "t": 19,
+          "metric": "hr",
+          "kind": "raised",
+          "level": "RED",
+          "rule": "baseline_deviation"
+        },
+        {
+          "t": 79,
+          "metric": "hr",
+          "kind": "deescalated",
+          "level": "AMBER"
+        },
+        {
+          "t": 139,
+          "metric": "hr",
+          "kind": "resolved",
+          "level": "GREEN"
+        }
+      ]
+    },
+    {
+      "name": "spo2_low_only_direction",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          }
+        },
+        "spo2": {
+          "rest": {
+            "center": 96.0,
+            "scale": 0.5,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.3,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 80,
+          "activity": "REST",
+          "hr": {
+            "v": 66.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 99.8,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 65,
+          "activity": "REST",
+          "hr": {
+            "v": 66.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 92.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 79,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        },
+        {
+          "t": 138,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        },
+        {
+          "t": 139,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "AMBER",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        }
+      ],
+      "events": [
+        {
+          "t": 139,
+          "metric": "spo2",
+          "kind": "raised",
+          "level": "AMBER",
+          "rule": "baseline_deviation"
+        }
+      ]
+    },
+    {
+      "name": "missing_activity_group_baseline",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          },
+          "light": {
+            "center": 82.0,
+            "scale": 6.0,
+            "n": 200
+          },
+          "active": null
+        },
+        "spo2": {
+          "rest": {
+            "center": 97.5,
+            "scale": 0.8,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.3,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 100,
+          "activity": "VIGOROUS",
+          "hr": {
+            "v": 138.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 65,
+          "activity": "VIGOROUS",
+          "hr": {
+            "v": 156.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 99,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        },
+        {
+          "t": 159,
+          "states": {
+            "hr": "AMBER",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "AMBER"
+        }
+      ],
+      "events": [
+        {
+          "t": 159,
+          "metric": "hr",
+          "kind": "raised",
+          "level": "AMBER",
+          "rule": "safety_net"
+        }
+      ]
+    },
+    {
+      "name": "motion_artefact_gating",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          },
+          "light": {
+            "center": 82.0,
+            "scale": 6.0,
+            "n": 200
+          },
+          "active": null
+        },
+        "spo2": {
+          "rest": {
+            "center": 97.5,
+            "scale": 0.8,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.3,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 20,
+          "activity": "REST",
+          "hr": {
+            "v": 66.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 90,
+          "activity": "MODERATE",
+          "hr": {
+            "v": 175.0,
+            "q": "MOTION"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        },
+        {
+          "duration_s": 20,
+          "activity": "REST",
+          "hr": {
+            "v": 68.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 33.5,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 60,
+          "states": {
+            "hr": "UNRELIABLE",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "UNRELIABLE"
+        },
+        {
+          "t": 120,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        }
+      ],
+      "events": []
+    },
+    {
+      "name": "temp_longer_persistence_and_scale_floor",
+      "monitoring": true,
+      "baseline": {
+        "hr": {
+          "rest": {
+            "center": 64.0,
+            "scale": 4.0,
+            "n": 500
+          }
+        },
+        "spo2": {
+          "rest": {
+            "center": 97.5,
+            "scale": 0.8,
+            "n": 500
+          }
+        },
+        "temp": {
+          "rest": {
+            "center": 33.5,
+            "scale": 0.08,
+            "n": 500
+          }
+        }
+      },
+      "segments": [
+        {
+          "duration_s": 125,
+          "activity": "REST",
+          "hr": {
+            "v": 66.0,
+            "q": "GOOD"
+          },
+          "spo2": {
+            "v": 97.5,
+            "q": "GOOD"
+          },
+          "temp": {
+            "v": 34.2,
+            "q": "GOOD"
+          }
+        }
+      ],
+      "checkpoints": [
+        {
+          "t": 89,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        },
+        {
+          "t": 118,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "GREEN"
+          },
+          "overall": "GREEN"
+        },
+        {
+          "t": 119,
+          "states": {
+            "hr": "GREEN",
+            "spo2": "GREEN",
+            "temp": "AMBER"
+          },
+          "overall": "AMBER"
+        }
+      ],
+      "events": [
+        {
+          "t": 119,
+          "metric": "temp",
+          "kind": "raised",
+          "level": "AMBER",
+          "rule": "baseline_deviation"
+        }
+      ]
+    }
+  ]
+}

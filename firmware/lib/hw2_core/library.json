@@ -1,0 +1,12 @@
+{
+  "name": "hw2_core",
+  "version": "1.0.0",
+  "description": "Platform-independent biomedical DSP, normative alert engine, SOS, reminder, and protocol core for HW-2 Astronaut Vitals Wearable",
+  "build": {
+    "flags": [
+      "-Iinclude"
+    ],
+    "srcDir": "src",
+    "includeDir": "include"
+  }
+}

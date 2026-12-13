@@ -1,0 +1,16 @@
+node_modules
+dist
+.vite
+.git
+android
+android/
+**/android/**
+ios
+.gradle
+.gradle-home
+.gradle-home-codex
+.gradle-home/
+.gradle-home-codex/
+.idea
+build
+release

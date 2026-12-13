@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">HW-2 Crew Companion</string>
+    <string name="title_activity_main">HW-2 Crew Companion</string>
+    <string name="package_name">com.hw2crew.companion</string>
+    <string name="custom_url_scheme">com.hw2crew.companion</string>
+</resources>

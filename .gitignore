@@ -1,0 +1,35 @@
+# secrets
+.env
+*.pem
+*.key
+infra/mosquitto/config/passwd
+firmware/include/secrets.h
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# data / state
+data/
+knowledge_base/processed/*.jsonl
+knowledge_base/documents/downloaded/
+
+# node
+node_modules/
+dist/
+.vite/
+
+# platformio
+firmware/.pio/
+.pio/
+.pio-core/
+.tools/
+
+# misc
+*.log
+.DS_Store
+
+.pio-core/

@@ -1,0 +1,2020 @@
+{
+  "schema_version": 1,
+  "generated": "2026-12-10",
+  "categories": {
+    "spaceflight_cardiovascular": "Spaceflight cardiovascular physiology",
+    "heart_rate_monitoring": "Heart-rate monitoring",
+    "spo2_monitoring": "Oxygen saturation monitoring",
+    "thermoregulation": "Thermoregulation",
+    "microgravity_cardiovascular_adaptation": "Microgravity and cardiovascular adaptation",
+    "activity_exercise": "Astronaut activity and exercise",
+    "sleep_circadian": "Sleep and circadian rhythms",
+    "long_duration_spaceflight": "Long-duration spaceflight",
+    "monitoring_technologies": "Physiological monitoring technologies",
+    "space_medicine_emergency": "Space medicine and emergency procedures",
+    "radiation_health": "Radiation-related health research",
+    "sensor_reliability_signal_processing": "Sensor reliability and signal processing"
+  },
+  "sources": [
+    {
+      "id": "hughson2018heart",
+      "title": "Heart in space: effect of the extraterrestrial environment on the cardiovascular system",
+      "authors": [
+        "Hughson RL",
+        "Helm A",
+        "Durante M"
+      ],
+      "year": 2018,
+      "publisher": "Nature Reviews Cardiology",
+      "doi": "10.1038/nrcardio.2017.157",
+      "url": "https://doi.org/10.1038/nrcardio.2017.157",
+      "document_type": "review",
+      "topics": [
+        "spaceflight_cardiovascular",
+        "microgravity_cardiovascular_adaptation",
+        "radiation_health"
+      ],
+      "key_findings": [
+        "Microgravity eliminates hydrostatic pressure gradients, causing rapid cephalad fluid redistribution, ~10-15% plasma volume contraction, and chronically elevated stroke volume and cardiac output during orbital flight.",
+        "Long-duration spaceflight accelerates arterial stiffening equivalent to 10-20 years of terrestrial aging and predisposes astronauts to post-landing orthostatic intolerance unless mitigated by daily aerobic and resistive countermeasures.",
+        "Deep-space missions beyond low Earth orbit combine chronic microgravity unloading with galactic cosmic ray and solar particle exposure, introducing potential vascular endothelial damage alongside autonomic remodeling."
+      ],
+      "limitations": [
+        "Synthesizes small heterogeneous spaceflight cohorts (typically n = 4-15 astronauts per experiment) across Shuttle, Mir, and ISS eras with differing exercise countermeasure hardware.",
+        "Direct human evidence for deep-space radiation cardiotoxicity remains limited to the small Apollo cohort, requiring reliance on rodent heavy-ion irradiation models."
+      ],
+      "supports_features": [
+        "baseline_engine",
+        "alert_engine",
+        "hr_estimation",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Nature Reviews Cardiology / PubMed)",
+      "notes_file": "knowledge_base/documents/notes/hughson2018heart.md"
+    },
+    {
+      "id": "norsk2015fluid",
+      "title": "Fluid shifts, vasodilatation and ambulatory blood pressure reduction during long duration spaceflight",
+      "authors": [
+        "Norsk P",
+        "Asmar A",
+        "Damgaard M",
+        "Christensen NJ"
+      ],
+      "year": 2015,
+      "publisher": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.2014.284869",
+      "url": "https://doi.org/10.1113/jphysiol.2014.284869",
+      "document_type": "journal_article",
+      "topics": [
+        "spaceflight_cardiovascular",
+        "microgravity_cardiovascular_adaptation",
+        "long_duration_spaceflight"
+      ],
+      "key_findings": [
+        "In 8 astronauts studied over 3-6 months on the ISS, stroke volume increased by 35% and cardiac output increased by 41% relative to seated upright 1 g reference values, significantly exceeding short-flight predictions.",
+        "Despite markedly elevated cardiac output, 24-hour ambulatory systolic, diastolic, and mean arterial blood pressures decreased by 8-10 mmHg in space due to a 39% reduction in systemic vascular resistance.",
+        "Heart rate remained largely unchanged relative to seated pre-flight baselines while plasma catecholamines did not rise, pointing to mechanical intrathoracic unloading and peripheral vasodilation."
+      ],
+      "limitations": [
+        "Small sample size (n = 8 male astronauts) precludes sex-stratified analysis and limits statistical power for inter-individual variance.",
+        "Reference terrestrial posture selection (seated vs. supine) strongly influences calculated percentage increases in stroke volume and cardiac output."
+      ],
+      "supports_features": [
+        "baseline_engine",
+        "hr_estimation",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (PubMed PMID 25774397 / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/norsk2015fluid.md"
+    },
+    {
+      "id": "buckey1996orthostatic",
+      "title": "Orthostatic intolerance after spaceflight",
+      "authors": [
+        "Buckey JC Jr",
+        "Lane LD",
+        "Levine BD",
+        "Watenpaugh DE",
+        "Wright SJ",
+        "Moore WE",
+        "Gaffney FA",
+        "Blomqvist CG"
+      ],
+      "year": 1996,
+      "publisher": "Journal of Applied Physiology",
+      "doi": "10.1152/jappl.1996.81.1.7",
+      "url": "https://doi.org/10.1152/jappl.1996.81.1.7",
+      "document_type": "journal_article",
+      "topics": [
+        "spaceflight_cardiovascular",
+        "microgravity_cardiovascular_adaptation"
+      ],
+      "key_findings": [
+        "On landing day after 9-14 day Space Shuttle missions, 9 of 14 astronauts (64%) failed to complete a 10-minute quiet upright stand test due to presyncope or hypotension.",
+        "All astronauts exhibited exaggerated upright tachycardia and reduced upright stroke volume post-flight compared with pre-flight stand tests.",
+        "Non-finishers could not mount an adequate compensatory rise in total peripheral vasoconstrictor resistance despite intact heart-rate acceleration, distinguishing syncope-prone crewmembers from finishers."
+      ],
+      "limitations": [
+        "Evaluated short-duration Space Shuttle missions (9-14 days) prior to modern ISS high-load resistive exercise and structured fluid-loading protocols.",
+        "Sample size of 14 crewmembers (11 men, 3 women) had limited power to isolate sex-specific autonomic mechanisms."
+      ],
+      "supports_features": [
+        "alert_engine",
+        "baseline_engine",
+        "hr_estimation",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Journal of Applied Physiology / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/buckey1996orthostatic.md"
+    },
+    {
+      "id": "perhonen2001cardiac",
+      "title": "Cardiac atrophy after bed rest and spaceflight",
+      "authors": [
+        "Perhonen MA",
+        "Franco F",
+        "Lane LD",
+        "Buckey JC",
+        "Blomqvist CG",
+        "Zerwekh JE",
+        "Peshock RM",
+        "Weatherall PT",
+        "Levine BD"
+      ],
+      "year": 2001,
+      "publisher": "Journal of Applied Physiology",
+      "doi": "10.1152/jappl.2001.91.2.645",
+      "url": "https://doi.org/10.1152/jappl.2001.91.2.645",
+      "document_type": "journal_article",
+      "topics": [
+        "microgravity_cardiovascular_adaptation",
+        "spaceflight_cardiovascular"
+      ],
+      "key_findings": [
+        "Cardiac MRI demonstrated a progressive decrease in left ventricular (LV) mass of 8.0% after 6 weeks and 15.6% after 12 weeks of horizontal/head-down bed rest, and a 9.1% mean LV mass reduction in 4 astronauts after just 10 days of spaceflight.",
+        "Left ventricular end-diastolic volume declined rapidly upon unloading and accounted for reduced upright stroke volume after both bed rest and orbital flight.",
+        "Physiological myocardial remodeling reflects reversible mechanical unloading from reduced cardiac work rather than pathological ischemic injury."
+      ],
+      "limitations": [
+        "Spaceflight MRI sub-cohort included only 4 male astronauts from a single 10-day Spacelab D-2 mission with minimal in-flight exercise countermeasures.",
+        "Post-flight MRI scans were acquired hours after landing following intravenous or oral rehydration variances."
+      ],
+      "supports_features": [
+        "baseline_engine",
+        "activity_classification",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Journal of Applied Physiology / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/perhonen2001cardiac.md"
+    },
+    {
+      "id": "fu2019blood",
+      "title": "Impact of prolonged spaceflight on orthostatic tolerance during ambulation and blood pressure profiles in astronauts",
+      "authors": [
+        "Fu Q",
+        "Shibata S",
+        "Hastings JL",
+        "Platts SH",
+        "Hamilton DM",
+        "Bungo MW",
+        "Stenger MB",
+        "Ribeiro C",
+        "Adams-Huet B",
+        "Levine BD"
+      ],
+      "year": 2019,
+      "publisher": "Circulation",
+      "doi": "10.1161/CIRCULATIONAHA.119.041050",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.119.041050",
+      "document_type": "journal_article",
+      "topics": [
+        "spaceflight_cardiovascular",
+        "long_duration_spaceflight",
+        "activity_exercise"
+      ],
+      "key_findings": [
+        "Among 12 ISS astronauts (8 men, 4 women) completing ~6 months in space with routine in-flight exercise countermeasures and post-landing saline infusion, none experienced orthostatic hypotension or presyncope during 24 hours of post-landing daily living.",
+        "In-flight 24-hour ambulatory blood pressure showed attenuated nocturnal dipping and mildly lower systolic/diastolic pressures relative to pre-flight ambulation.",
+        "Structured in-flight endurance/resistive exercise combined with landing-day volume resuscitation effectively preserved real-world ambulatory orthostatic stability despite residual tachycardia on standing."
+      ],
+      "limitations": [
+        "Cohort size of 12 astronauts could not isolate the independent contribution of exercise training versus post-landing intravenous/oral fluid loading.",
+        "Beat-to-beat finger photoplethysmographic blood pressure during activities of daily living is sensitive to hydrostatic hand-position artifacts."
+      ],
+      "supports_features": [
+        "baseline_engine",
+        "activity_classification",
+        "reminders",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (PubMed PMID 31319685 / Circulation DOI)",
+      "notes_file": "knowledge_base/documents/notes/fu2019blood.md"
+    },
+    {
+      "id": "garrettbakelman2019twins",
+      "title": "The NASA Twins Study: A multidimensional analysis of a year-long human spaceflight",
+      "authors": [
+        "Garrett-Bakelman FE",
+        "Darshi M",
+        "Green SJ",
+        "Gur RC",
+        "Lin L",
+        "Macias BR",
+        "McKenna MJ",
+        "Meydan C",
+        "Mishra T",
+        "Nasrini J",
+        "Piening BD",
+        "Rizzardi LF",
+        "Sharma K",
+        "Siamwala JH",
+        "Taylor L",
+        "Vitaterna MH"
+      ],
+      "year": 2019,
+      "publisher": "Science",
+      "doi": "10.1126/science.aau8650",
+      "url": "https://doi.org/10.1126/science.aau8650",
+      "document_type": "journal_article",
+      "topics": [
+        "long_duration_spaceflight",
+        "spaceflight_cardiovascular",
+        "radiation_health"
+      ],
+      "key_findings": [
+        "Across a 340-day ISS mission comparing one monozygotic twin in orbit against his genetically matched ground control, carotid intima-media thickness increased in flight alongside cephalad fluid shifts, ocular structural changes, and inflammatory cytokine shifts.",
+        "Over 90% of multi-omic, telomeric, transcriptomic, and physiological shifts returned toward pre-flight individual baseline within six months post-landing, though select genomic instability, telomere-shortening, and cognitive decrements persisted.",
+        "Longitudinal within-subject baseline profiling proved essential to separate true spaceflight-induced deviations from natural intra-individual biological variability."
+      ],
+      "limitations": [
+        "Single pair of monozygotic male twins (n = 1 flight subject, n = 1 ground control) prevents generalization across sex, age, and genetic diversity.",
+        "Confounding differences in diet, workload, cabin CO2, and exercise schedule between the orbital and ground twin cannot be fully disentangled from microgravity and radiation."
+      ],
+      "supports_features": [
+        "baseline_engine",
+        "alert_engine",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Science / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/garrettbakelman2019twins.md"
+    },
+    {
+      "id": "fraser2012heart",
+      "title": "Heart rate and daily physical activity with long-duration habitation of the International Space Station",
+      "authors": [
+        "Fraser KS",
+        "Greaves DK",
+        "Shoemaker JK",
+        "Blaber AP",
+        "Hughson RL"
+      ],
+      "year": 2012,
+      "publisher": "Aviation, Space, and Environmental Medicine",
+      "doi": "10.3357/asem.3206.2012",
+      "url": "https://doi.org/10.3357/asem.3206.2012",
+      "document_type": "journal_article",
+      "topics": [
+        "heart_rate_monitoring",
+        "activity_exercise",
+        "long_duration_spaceflight"
+      ],
+      "key_findings": [
+        "Continuous 24-hour Holter ECG and wrist/ankle actigraphy in ISS astronauts showed lower average daily heart rate and reduced low-intensity postural muscle activity in microgravity outside scheduled countermeasure bouts.",
+        "Elimination of gravitational weight-bearing removes the constant low-level cardiovascular load of terrestrial standing and walking, compressing non-exercise daytime heart rate closer to resting values.",
+        "Brief scheduled exercise sessions generated essential high-heart-rate spikes, making simultaneous accelerometry critical for interpreting ambulatory spaceflight heart-rate recordings."
+      ],
+      "limitations": [
+        "Small ISS astronaut sample (n = 7-8) monitored during discrete 24-hour windows rather than continuous full-mission wear.",
+        "Limb actigraphy in weightlessness over-represents upper-limb translation relative to lower-limb antigravity work."
+      ],
+      "supports_features": [
+        "hr_estimation",
+        "activity_classification",
+        "baseline_engine",
+        "alert_engine"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (PubMed PMID 22764612 / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/fraser2012heart.md"
+    },
+    {
+      "id": "xu2013hrv",
+      "title": "Reduced heart rate variability during sleep in long-duration spaceflight",
+      "authors": [
+        "Xu D",
+        "Shoemaker JK",
+        "Blaber AP",
+        "Arbeille P",
+        "Fraser K",
+        "Hughson RL"
+      ],
+      "year": 2013,
+      "publisher": "American Journal of Physiology-Regulatory, Integrative and Comparative Physiology",
+      "doi": "10.1152/ajpregu.00423.2012",
+      "url": "https://doi.org/10.1152/ajpregu.00423.2012",
+      "document_type": "journal_article",
+      "topics": [
+        "heart_rate_monitoring",
+        "sleep_circadian",
+        "spaceflight_cardiovascular"
+      ],
+      "key_findings": [
+        "Nocturnal sleep recordings during long-duration ISS missions demonstrated reduced high-frequency heart rate variability (parasympathetic vagal modulation) compared with pre-flight sleep despite lower or unchanged mean sleeping heart rate.",
+        "Altered nocturnal autonomic balance persisted throughout flight and required weeks of post-landing recovery to return toward pre-flight vagal tone.",
+        "Sleep provides the cleanest low-motion physiological window in orbit for tracking longitudinal autonomic adaptation free from daytime task and motion confounders."
+      ],
+      "limitations": [
+        "Small astronaut cohort (n = 7) recorded during periodic 24-hour Holter sessions without full polysomnographic sleep-stage scoring.",
+        "Respiration rate was not clamped during spontaneous sleep, which can influence spectral high-frequency HRV bands."
+      ],
+      "supports_features": [
+        "hr_estimation",
+        "sleep_analysis",
+        "baseline_engine",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Am J Physiol / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/xu2013hrv.md"
+    },
+    {
+      "id": "li2017digital",
+      "title": "Digital Health: Tracking Physiomes and Activity Using Wearable Biosensors Reveals Useful Health-Related Information",
+      "authors": [
+        "Li X",
+        "Dunn J",
+        "Salins D",
+        "Zhou G",
+        "Zhou W",
+        "Schussler-Fiorenza Rose SM",
+        "Perelman D",
+        "Colbert E",
+        "Gutierrez R",
+        "Sutton S",
+        "Rego S",
+        "Wu R",
+        "Luo K",
+        "Lee H",
+        "Snyder MP"
+      ],
+      "year": 2017,
+      "publisher": "PLoS Biology",
+      "doi": "10.1371/journal.pbio.2001402",
+      "url": "https://doi.org/10.1371/journal.pbio.2001402",
+      "document_type": "journal_article",
+      "topics": [
+        "monitoring_technologies",
+        "heart_rate_monitoring",
+        "thermoregulation",
+        "spo2_monitoring"
+      ],
+      "key_findings": [
+        "Longitudinal multi-sensor wearable monitoring (>250,000 daily measurements across 43-60 participants) showed that healthy individuals maintain tight personal physiological baselines whose inter-individual spread overlaps broad clinical ranges.",
+        "Activity-stratified outlier detection (Change- of-Heart / personal delta-HR and skin temperature elevation) identified presymptomatic Lyme disease, viral infections, and aircraft-cabin hypoxia (SpO2 drops) days before clinical presentation.",
+        "Stratifying wearable heart rate and skin temperature by concurrent physical activity and circadian phase dramatically reduced false-positive anomaly detections."
+      ],
+      "limitations": [
+        "Consumer wrist wearables exhibited substantial motion artifacts and occasional sensor dropouts requiring aggressive pre-filtering.",
+        "Retrospective anomaly-detection validation had modest sample sizes for acute clinical events and did not establish medical diagnostic specificity."
+      ],
+      "supports_features": [
+        "baseline_engine",
+        "alert_engine",
+        "temperature_monitoring",
+        "hr_estimation",
+        "spo2_estimation"
+      ],
+      "access": "open_access",
+      "license": "CC-BY-4.0",
+      "download_url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.2001402&type=printable",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (PLoS Biology CC-BY-4.0 / PubMed)",
+      "notes_file": "knowledge_base/documents/notes/li2017digital.md"
+    },
+    {
+      "id": "mishra2020presymptomatic",
+      "title": "Pre-symptomatic detection of COVID-19 from smartwatch data",
+      "authors": [
+        "Mishra T",
+        "Wang M",
+        "Metwally AA",
+        "Bogu GK",
+        "Brooks AW",
+        "Bahmani A",
+        "Ariniello A",
+        "Kellogg R",
+        "Mbonu O",
+        "Snyder MP"
+      ],
+      "year": 2020,
+      "publisher": "Nature Biomedical Engineering",
+      "doi": "10.1038/s41551-020-00640-6",
+      "url": "https://doi.org/10.1038/s41551-020-00640-6",
+      "document_type": "journal_article",
+      "topics": [
+        "heart_rate_monitoring",
+        "monitoring_technologies",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "In a cohort of 5,262 smartwatch users (including 32 confirmed COVID-19 cases), resting heart-rate-over-steps anomalies and cumulative-sum (CuSum) online detection flagged physiological deviations in 63% of cases prior to symptom onset.",
+        "Online anomaly algorithms relying on robust rolling median/IQR or CuSum test statistics over resting/low-step windows controlled false-alarm rates while remaining computable in real time.",
+        "Non-infectious stressors including psychological stress, sleep loss, and intense travel also triggered alerts, necessitating contextual user prompts and multi-hour persistence."
+      ],
+      "limitations": [
+        "Relied on self-reported symptom dates and opportunistic consumer smartwatch cohorts with uneven wear compliance.",
+        "Moderate specificity: resting heart-rate drift detects generalized autonomic perturbation rather than pathogen-specific pathology."
+      ],
+      "supports_features": [
+        "baseline_engine",
+        "alert_engine",
+        "hr_estimation",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Nature Biomedical Engineering / PubMed)",
+      "notes_file": "knowledge_base/documents/notes/mishra2020presymptomatic.md"
+    },
+    {
+      "id": "bent2020investigating",
+      "title": "Investigating sources of inaccuracy in wearable optical heart rate sensors",
+      "authors": [
+        "Bent B",
+        "Goldstein BA",
+        "Kibbe WA",
+        "Dunn JP"
+      ],
+      "year": 2020,
+      "publisher": "npj Digital Medicine",
+      "doi": "10.1038/s41746-020-0226-6",
+      "url": "https://doi.org/10.1038/s41746-020-0226-6",
+      "document_type": "journal_article",
+      "topics": [
+        "heart_rate_monitoring",
+        "monitoring_technologies",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Evaluated consumer and research wrist PPG wearables against continuous chest ECG across 53 participants spanning Fitzpatrick skin types I-VI during rest, deep breathing, walking, and typing.",
+        "Physical activity was the dominant driver of optical heart-rate error: mean absolute error increased by ~30% during walking/typing compared with seated rest, with frequent dropouts and cadence artifacts.",
+        "Mean directional heart-rate error did not differ statistically across Fitzpatrick skin tones for green-LED wrist HR monitors at rest, unlike two-wavelength red/IR pulse oximetry, though device-to-device variance and motion degradation were large."
+      ],
+      "limitations": [
+        "Tested green-wavelength wrist PPG devices primarily at normoxic rest and moderate indoor activities rather than red/IR reflectance sensors (`MAX30102`) under vigorous exercise.",
+        "Sample size per individual Fitzpatrick skin-type stratum (~8-10 subjects per group) had limited power for subtle interaction effects."
+      ],
+      "supports_features": [
+        "hr_estimation",
+        "signal_quality",
+        "motion_artefacts",
+        "validation_protocol"
+      ],
+      "access": "open_access",
+      "license": "CC-BY-4.0",
+      "download_url": "https://www.nature.com/articles/s41746-020-0226-6.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (npj Digital Medicine CC-BY-4.0 / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/bent2020investigating.md"
+    },
+    {
+      "id": "allen2007ppg",
+      "title": "Photoplethysmography and its application in clinical physiological measurement",
+      "authors": [
+        "Allen J"
+      ],
+      "year": 2007,
+      "publisher": "Physiological Measurement",
+      "doi": "10.1088/0967-3334/28/3/R01",
+      "url": "https://doi.org/10.1088/0967-3334/28/3/R01",
+      "document_type": "review",
+      "topics": [
+        "heart_rate_monitoring",
+        "spo2_monitoring",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Photoplethysmography measures optical absorption/backscatter comprising a small cardiac-synchronous pulsatile component (AC, typically 0.1-2% of total intensity) superimposed on a quasi-static tissue/venous baseline (DC).",
+        "Low peripheral perfusion from cold-induced vasoconstriction, probe contact-pressure variation, ambient light flicker (50/60 Hz), and motion artifacts severely distort AC/DC ratios and inter-beat interval peaks.",
+        "Reflectance-mode PPG sensors placed on the wrist yield substantially smaller perfusion indices (AC/DC) than fingertip transmittance probes due to shallower vascular plexus density."
+      ],
+      "limitations": [
+        "Focuses primarily on clinical bedside fingertip/earlobe probes rather than untethered low-power wearable microcontrollers.",
+        "Predates modern multi-channel accelerometer-assisted sparse spectral PPG reconstruction techniques."
+      ],
+      "supports_features": [
+        "hr_estimation",
+        "spo2_estimation",
+        "signal_quality",
+        "motion_artefacts"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Physiological Measurement / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/allen2007ppg.md"
+    },
+    {
+      "id": "jubran2015pulse",
+      "title": "Pulse oximetry",
+      "authors": [
+        "Jubran A"
+      ],
+      "year": 2015,
+      "publisher": "Critical Care",
+      "doi": "10.1186/s13054-015-0984-8",
+      "url": "https://doi.org/10.1186/s13054-015-0984-8",
+      "document_type": "review",
+      "topics": [
+        "spo2_monitoring",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Two-wavelength pulse oximeters estimate arterial oxygen saturation (SpO2) from the red-to-infrared pulsatile absorbance ratio empirically calibrated against invasive co-oximetry (SaO2) in healthy volunteers.",
+        "Even cleared clinical pulse oximeters exhibit 95% confidence bounds of approximately +/- 4% relative to true SaO2 and degrade markedly below SaO2 of 80%, during motion, or under poor peripheral perfusion.",
+        "Standard two-wavelength oximetry cannot distinguish carboxyhemoglobin or methemoglobin from oxyhemoglobin, causing dangerous SpO2 overestimation during carbon monoxide or toxic inhalation events."
+      ],
+      "limitations": [
+        "Evaluates hospital-grade cleared oximeters rather than uncalibrated prototype reflectance modules.",
+        "Clinical critical-care thresholds discussed in ICU populations are not transferable to uncalibrated wearable hardware."
+      ],
+      "supports_features": [
+        "spo2_estimation",
+        "signal_quality",
+        "alert_engine",
+        "assistant_rag"
+      ],
+      "access": "open_access",
+      "license": "CC-BY-4.0",
+      "download_url": "https://ccforum.biomedcentral.com/counter/pdf/10.1186/s13054-015-0984-8.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Critical Care CC-BY-4.0 / PubMed)",
+      "notes_file": "knowledge_base/documents/notes/jubran2015pulse.md"
+    },
+    {
+      "id": "sjoding2020racial",
+      "title": "Racial Bias in Pulse Oximetry Measurement",
+      "authors": [
+        "Sjoding MW",
+        "Dickson RP",
+        "Iwashyna TJ",
+        "Gay SE",
+        "Valley TS"
+      ],
+      "year": 2020,
+      "publisher": "The New England Journal of Medicine",
+      "doi": "10.1056/NEJMc2029240",
+      "url": "https://doi.org/10.1056/NEJMc2029240",
+      "document_type": "journal_article",
+      "topics": [
+        "spo2_monitoring",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Across 10,789 paired pulse oximetry (SpO2) and arterial blood-gas co-oximetry (SaO2) measurements in two large hospital cohorts, occult hypoxemia (SaO2 < 88% despite SpO2 of 92-96%) occurred nearly three times as often in Black patients (11.4-11.7%) as in White patients (3.6%).",
+        "Epidermal melanin differentially absorbs red (~660 nm) versus near-infrared light and interacts with tissue scattering, biasing empirical ratio-of-ratios calibration curves derived predominantly on light-skinned subjects.",
+        "Relying on a single universal SpO2 threshold without accounting for optical skin-pigmentation bias and individual baseline offsets risks missed hypoxemia."
+      ],
+      "limitations": [
+        "Used self-reported race in electronic health records as a coarse proxy rather than objective spectrophotometric skin-melanin measurement.",
+        "Paired SpO2 and arterial blood gas readings were matched within up to 10 minutes in routine hospital care rather than simultaneous beat-locked sampling."
+      ],
+      "supports_features": [
+        "spo2_estimation",
+        "validation_protocol",
+        "baseline_engine",
+        "assistant_rag"
+      ],
+      "access": "open_access",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (NEJM / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/sjoding2020racial.md"
+    },
+    {
+      "id": "zhang2015troika",
+      "title": "TROIKA: A General Framework for Heart Rate Monitoring Using Wrist-Type Photoplethysmographic Signals During Intensive Physical Exercise",
+      "authors": [
+        "Zhang Z",
+        "Pi Z",
+        "Liu B"
+      ],
+      "year": 2015,
+      "publisher": "IEEE Transactions on Biomedical Engineering",
+      "doi": "10.1109/TBME.2014.2359372",
+      "url": "https://doi.org/10.1109/TBME.2014.2359372",
+      "document_type": "journal_article",
+      "topics": [
+        "sensor_reliability_signal_processing",
+        "heart_rate_monitoring"
+      ],
+      "key_findings": [
+        "During vigorous treadmill running, wrist PPG spectra are dominated by arm-swing cadence and harmonics (1.5-3.5 Hz) that directly overlap physiological cardiac frequencies (90-210 bpm).",
+        "Combining tri-axial wrist accelerometry with PPG signal decomposition, sparse spectral reconstruction, and temporal peak tracking achieved ~2.34 bpm mean absolute error on 12 running subjects.",
+        "Without synchronous tri-axial accelerometer reference channels, time-domain peak detectors frequently lock onto locomotion cadence rather than cardiac pulses."
+      ],
+      "limitations": [
+        "High computational complexity of iterative sparse signal reconstruction (FOCUSS/SSR) exceeds strict millisecond budgets on constrained microcontrollers unless simplified.",
+        "Evaluated on 12 young healthy subjects using green-LED wrist PPG during rhythmic treadmill running rather than arbitrary upper-limb astronaut tasks."
+      ],
+      "supports_features": [
+        "motion_artefacts",
+        "signal_quality",
+        "hr_estimation",
+        "validation_protocol"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (IEEE TBME / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/zhang2015troika.md"
+    },
+    {
+      "id": "iso80601_2_61_2017",
+      "title": "ISO 80601-2-61:2017 Medical electrical equipment — Part 2-61: Particular requirements for basic safety and essential performance of pulse oximeter equipment",
+      "authors": [
+        "International Organization for Standardization"
+      ],
+      "year": 2017,
+      "publisher": "ISO / IEC",
+      "doi": null,
+      "url": "https://www.iso.org/standard/69894.html",
+      "document_type": "technical_standard",
+      "topics": [
+        "spo2_monitoring",
+        "sensor_reliability_signal_processing",
+        "monitoring_technologies"
+      ],
+      "key_findings": [
+        "Defines SpO2 accuracy via root-mean-square error (Arms) <= 4.0% across the 70%-100% arterial oxygen saturation (SaO2) range compared against invasive arterial blood-gas co-oximetry.",
+        "Mandates controlled progressive hypoxia desaturation studies in human volunteers spanning stable plateaus from 70% to 100% SaO2; normoxic-only testing (95%-100%) cannot establish pulse oximeter compliance.",
+        "Requires explicit indication of signal inadequacy or sensor-off faults rather than displaying stale or unverified saturation estimates as valid physiological data."
+      ],
+      "limitations": [
+        "Paywalled international regulatory standard intended for commercial clinical medical devices rather than academic research prototypes.",
+        "Controlled laboratory desaturation in healthy seated adults underestimates real-world error under severe hypotension, hypothermia, or heavy motion."
+      ],
+      "supports_features": [
+        "spo2_estimation",
+        "validation_protocol",
+        "signal_quality",
+        "alert_engine"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (ISO catalog standard 69894)",
+      "notes_file": "knowledge_base/documents/notes/iso80601_2_61_2017.md"
+    },
+    {
+      "id": "fda2013pulseox",
+      "title": "Pulse Oximeters - Premarket Notification Submissions [510(k)s]: Guidance for Industry and Food and Drug Administration Staff",
+      "authors": [
+        "U.S. Food and Drug Administration"
+      ],
+      "year": 2013,
+      "publisher": "U.S. Department of Health and Human Services / FDA CDRH",
+      "doi": null,
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pulse-oximeters-premarket-notification-submissions-510ks-guidance-industry-and-food-and-drug",
+      "document_type": "regulatory_guidance",
+      "topics": [
+        "spo2_monitoring",
+        "monitoring_technologies",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Recommends tighter root-mean-square accuracy targets (Arms <= 3.0% for transmittance sensors, <= 3.5% for ear/clip/reflectance sensors) over 70%-100% SaO2 across >= 200 data pairs in >= 10 subjects.",
+        "Recommends demographic diversity in controlled desaturation cohorts, specifically including darkly pigmented subjects (>= 2 subjects or >= 15% of the study pool, since under review for expansion).",
+        "Distinguishes cleared prescription medical pulse oximeters from non-medical general wellness or research devices that must not claim diagnostic capability."
+      ],
+      "limitations": [
+        "The 2013 minimum threshold of >= 2 darkly pigmented subjects proved statistically underpowered to prevent pigmentation bias later documented by Sjoding et al. (2020).",
+        "Applies to U.S. commercial 510(k) medical device clearance rather than experimental spaceflight research prototypes."
+      ],
+      "supports_features": [
+        "spo2_estimation",
+        "validation_protocol",
+        "assistant_rag"
+      ],
+      "access": "public_domain",
+      "license": "US-Gov-public-domain",
+      "download_url": "https://www.fda.gov/media/72470/download",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (FDA CDRH official guidance portal)",
+      "notes_file": "knowledge_base/documents/notes/fda2013pulseox.md"
+    },
+    {
+      "id": "maxim_max30102",
+      "title": "MAX30102: High-Sensitivity Pulse Oximeter and Heart-Rate Sensor for Wearable Health (Datasheet Rev 1, 19-7740)",
+      "authors": [
+        "Analog Devices / Maxim Integrated"
+      ],
+      "year": 2018,
+      "publisher": "Analog Devices / Maxim Integrated",
+      "doi": null,
+      "url": "https://www.analog.com/en/products/max30102.html",
+      "document_type": "datasheet",
+      "topics": [
+        "heart_rate_monitoring",
+        "spo2_monitoring",
+        "monitoring_technologies",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Integrates a 660 nm red LED, 880 nm infrared LED, photodetector, 18-bit sigma-delta ADC, ambient light cancellation, and 32-sample FIFO on a 400 kHz I2C interface at fixed 7-bit address 0x57.",
+        "Requires a 1.8 V core supply (VDD) and separate 3.3 V-5.0 V LED driver supply (VLED+), with programmable LED pulse width (69-411 us), current (0-51 mA), and sample rate (50-3200 sps).",
+        "Provides hardware ambient-light rejection and ADC full-scale range selection (2048-16384 nA) but outputs raw optical counts requiring external firmware filtering and empirical SpO2 calibration."
+      ],
+      "limitations": [
+        "Does not perform on-chip BPM or SpO2 calculation and supplies no medically calibrated SpO2 lookup table for wrist reflectance mounting.",
+        "Many low-cost breakout boards wire I2C pull-up resistors to the 1.8 V regulator rail instead of 3.3 V, causing marginal logic levels on shared 3.3 V ESP32 buses."
+      ],
+      "supports_features": [
+        "hr_estimation",
+        "spo2_estimation",
+        "signal_quality",
+        "power_management"
+      ],
+      "access": "open_access",
+      "license": "publisher",
+      "download_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX30102.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Analog Devices official datasheet MAX30102.pdf)",
+      "notes_file": "knowledge_base/documents/notes/maxim_max30102.md"
+    },
+    {
+      "id": "maxim_max30205",
+      "title": "MAX30205: Human Body Temperature Sensor (Datasheet Rev 0, 19-8504)",
+      "authors": [
+        "Analog Devices / Maxim Integrated"
+      ],
+      "year": 2016,
+      "publisher": "Analog Devices / Maxim Integrated",
+      "doi": null,
+      "url": "https://www.analog.com/en/products/max30205.html",
+      "document_type": "datasheet",
+      "topics": [
+        "thermoregulation",
+        "monitoring_technologies",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Provides 16-bit (0.00390625 degC LSB) digital temperature measurements with +/- 0.1 degC maximum clinical accuracy over 37.0-39.0 degC and +/- 0.25 degC accuracy across 15-45 degC.",
+        "Operates from 2.7 V to 3.3 V with 600 uA active supply current, 1.65 uA one-shot/shutdown mode, 50 ms maximum conversion time, and 400 kHz I2C interface across strappable addresses 0x48-0x4F (up to 32 addresses via tri-level A0-A2).",
+        "Thermal sensing accuracy at the IC die depends critically on low-impedance PCB copper thermal coupling to the skin contact pad and isolation from self-heating MCU/LED components."
+      ],
+      "limitations": [
+        "Measures local die/pad contact temperature only; when worn on the wrist, readings reflect peripheral skin surface temperature rather than core body temperature.",
+        "Thermal time constant of breakout PCBs and air gaps introduces 2-3 minutes of equilibration lag upon donning."
+      ],
+      "supports_features": [
+        "temperature_monitoring",
+        "signal_quality",
+        "power_management",
+        "validation_protocol"
+      ],
+      "access": "open_access",
+      "license": "publisher",
+      "download_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX30205.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Analog Devices official datasheet MAX30205.pdf)",
+      "notes_file": "knowledge_base/documents/notes/maxim_max30205.md"
+    },
+    {
+      "id": "invensense_mpu6050",
+      "title": "MPU-6000 and MPU-6050 Product Specification (Revision 3.4, PS-MPU-6000A-00)",
+      "authors": [
+        "TDK InvenSense"
+      ],
+      "year": 2013,
+      "publisher": "TDK InvenSense",
+      "doi": null,
+      "url": "https://invensense.tdk.com/products/motion-tracking/6-axis/mpu-6050/",
+      "document_type": "datasheet",
+      "topics": [
+        "activity_exercise",
+        "monitoring_technologies",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Combines a 3-axis MEMS accelerometer (+/-2, +/-4, +/-8, +/-16 g programmable full-scale) and 3-axis MEMS gyroscope (+/-250, +/-500, +/-1000, +/-2000 dps) with 16-bit ADCs and programmable digital low-pass filters (5-260 Hz).",
+        "Uses I2C 7-bit address 0x68 when AD0 = LOW or 0x69 when AD0 = HIGH (3.3 V), while the WHO_AM_I register (0x75) always returns 0x68 regardless of AD0 state.",
+        "Supports 400 kHz Fast-mode I2C, 1024-byte FIFO buffer, and configurable sample-rate divider from the 1 kHz gyro output rate."
+      ],
+      "limitations": [
+        "MEMS gyroscope zero-rate output bias (+/- 20 dps uncalibrated initial tolerance, temperature-sensitive) accumulates drift during open-loop orientation integration.",
+        "Accelerometer static tilt angles become physically undefined in microgravity (|a| -> 0 g) where no gravitational reference vector exists."
+      ],
+      "supports_features": [
+        "activity_classification",
+        "fall_detection",
+        "motion_artefacts",
+        "signal_quality"
+      ],
+      "access": "open_access",
+      "license": "publisher",
+      "download_url": "https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (TDK InvenSense official datasheet PS-MPU-6000A-00)",
+      "notes_file": "knowledge_base/documents/notes/invensense_mpu6050.md"
+    },
+    {
+      "id": "maxim_ds3231",
+      "title": "DS3231: Extremely Accurate I2C-Integrated RTC/TCXO/Crystal (Datasheet Rev 10, 19-5170)",
+      "authors": [
+        "Analog Devices / Maxim Integrated"
+      ],
+      "year": 2015,
+      "publisher": "Analog Devices / Maxim Integrated",
+      "doi": null,
+      "url": "https://www.analog.com/en/products/ds3231.html",
+      "document_type": "datasheet",
+      "topics": [
+        "monitoring_technologies",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Maintains +/- 2 ppm timekeeping accuracy (+/- 1 minute/year, ~0.17 s/day) across 0 degC to +40 degC via an integrated temperature-compensated crystal oscillator (TCXO) at fixed I2C address 0x68.",
+        "Provides seamless automatic switchover to VBAT backup coin-cell power (< 3 uA timekeeping current) and an Oscillator Stop Flag (OSF) bit in the Status register (0x0F) indicating power loss or invalid time.",
+        "Supports 400 kHz Fast-mode I2C, two programmable time-of-day alarms, and an internal temperature register (0.25 degC resolution updated every 64 s for crystal compensation)."
+      ],
+      "limitations": [
+        "Provides 1-second BCD calendar resolution only; sub-second millisecond stamping requires disciplining the MCU monotonic timer to the 1 Hz RTC second rollover.",
+        "Common third-party ZS-042 breakout modules include an AT24C32 EEPROM at 0x57 and a trickle-charge resistor/diode unsafe for non-rechargeable CR2032 cells."
+      ],
+      "supports_features": [
+        "signal_quality",
+        "reminders",
+        "sos_system",
+        "validation_protocol"
+      ],
+      "access": "open_access",
+      "license": "publisher",
+      "download_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/DS3231.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Analog Devices official datasheet DS3231.pdf)",
+      "notes_file": "knowledge_base/documents/notes/maxim_ds3231.md"
+    },
+    {
+      "id": "diodes_pam8403",
+      "title": "PAM8403: Filterless 3W Class-D Stereo Audio Amplifier (Datasheet Rev 2-3)",
+      "authors": [
+        "Diodes Incorporated"
+      ],
+      "year": 2012,
+      "publisher": "Diodes Incorporated",
+      "doi": null,
+      "url": "https://www.diodes.com/part/view/PAM8403/",
+      "document_type": "datasheet",
+      "topics": [
+        "monitoring_technologies",
+        "space_medicine_emergency"
+      ],
+      "key_findings": [
+        "Delivers up to 3 W per channel into 4 ohm loads (or ~1.5 W into 8 ohm loads) from a 5.0 V supply (operating range 2.5 V-5.5 V) with up to 90% Class-D efficiency without external LC output filters.",
+        "Draws low quiescent current (~16 mA at 5 V, < 1 uA in SHDN mute) and features short-circuit and thermal overload protection.",
+        "Peak transient load currents during loud alarm tones or speech output reach > 0.5-1.0 A, requiring decoupling from sensitive 3.3 V MCU/analog rails and volume limiting for small < 1 W speakers."
+      ],
+      "limitations": [
+        "Requires an external RC low-pass anti-aliasing filter when driven by high-frequency MCU PWM outputs instead of a true analog DAC.",
+        "High-frequency Class-D bridge-tied-load switching edges on long unshielded speaker leads can radiate EMI into nearby analog circuits."
+      ],
+      "supports_features": [
+        "alert_engine",
+        "sos_system",
+        "reminders",
+        "power_management"
+      ],
+      "access": "open_access",
+      "license": "publisher",
+      "download_url": "https://www.diodes.com/assets/Datasheets/PAM8403.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Diodes Incorporated official datasheet PAM8403.pdf)",
+      "notes_file": "knowledge_base/documents/notes/diodes_pam8403.md"
+    },
+    {
+      "id": "invensense_inmp441",
+      "title": "INMP441: Omnidirectional Microphone with Bottom Port and I2S Digital Output (Datasheet Rev 1.1, DS-INMP441-00)",
+      "authors": [
+        "TDK InvenSense"
+      ],
+      "year": 2014,
+      "publisher": "TDK InvenSense",
+      "doi": null,
+      "url": "https://invensense.tdk.com/wp-content/uploads/2015/02/INMP441.pdf",
+      "document_type": "datasheet",
+      "topics": [
+        "monitoring_technologies",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Integrates a MEMS acoustic transducer, impedance converter, fourth-order sigma-delta modulator, decimation filter, and 24-bit I2S digital interface in a 3.3 V (1.62-3.63 V) package drawing 1.4 mA active current.",
+        "Delivers 61 dBA signal-to-noise ratio, -26 dBFS sensitivity at 94 dB SPL, flat 60 Hz-15 kHz frequency response, and 120 dB SPL acoustic overload point.",
+        "Eliminates analog microphone preamplifier noise pickup from Wi-Fi TX bursts by transmitting digital 24-bit two's-complement audio directly over SCK, WS, and SD lines."
+      ],
+      "limitations": [
+        "Tri-states the SD data pin during the unselected stereo half-frame (controlled by L/R strap), requiring proper single-channel I2S slot configuration and pull-down stability.",
+        "Bottom-port MEMS acoustic opening requires an unobstructed gasketed enclosure port on the wearable housing."
+      ],
+      "supports_features": [
+        "assistant_rag",
+        "sos_system",
+        "power_management"
+      ],
+      "access": "open_access",
+      "license": "publisher",
+      "download_url": "https://invensense.tdk.com/wp-content/uploads/2015/02/INMP441.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (TDK InvenSense official datasheet INMP441.pdf)",
+      "notes_file": "knowledge_base/documents/notes/invensense_inmp441.md"
+    },
+    {
+      "id": "espressif_esp32wroom32",
+      "title": "ESP32-WROOM-32 Datasheet (Version 3.4)",
+      "authors": [
+        "Espressif Systems"
+      ],
+      "year": 2023,
+      "publisher": "Espressif Systems",
+      "doi": null,
+      "url": "https://www.espressif.com/en/products/modules/esp32",
+      "document_type": "datasheet",
+      "topics": [
+        "monitoring_technologies",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Provides a dual-core 32-bit Xtensa LX6 MCU (up to 240 MHz, 520 KB SRAM, 4 MB SPI flash), 802.11 b/g/n Wi-Fi, dual hardware I2C controllers, SPI, I2S, LEDC PWM, and 12-bit SAR ADCs.",
+        "Enforces strict hardware pin constraints: GPIO34-39 are input-only without internal pull-ups; strapping pins GPIO0, GPIO2, GPIO5, GPIO12, and GPIO15 affect boot/flash voltage; ADC2 cannot be used concurrently with active Wi-Fi.",
+        "Active Wi-Fi transmission draws transient current peaks of 180-240+ mA at 3.3 V (~80-100 mA modem-sleep/receive), dominating wearable battery budgets alongside TFT backlight draw."
+      ],
+      "limitations": [
+        "On-chip 12-bit SAR ADC exhibits non-linearity near rail extremes (< 150 mV and > 3.1 V), requiring calibration (`esp_adc_cal`) and divider scaling for battery voltage sensing.",
+        "Single shared radio and 4 MB flash partition constrain offline ring-buffer retention depth (`LittleFS`) relative to external SD storage."
+      ],
+      "supports_features": [
+        "power_management",
+        "signal_quality",
+        "sos_system",
+        "alert_engine"
+      ],
+      "access": "open_access",
+      "license": "publisher",
+      "download_url": "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Espressif Systems official datasheet esp32-wroom-32_datasheet_en.pdf)",
+      "notes_file": "knowledge_base/documents/notes/espressif_esp32wroom32.md"
+    },
+    {
+      "id": "bland1986statistical",
+      "title": "Statistical methods for assessing agreement between two methods of clinical measurement",
+      "authors": [
+        "Bland JM",
+        "Altman DG"
+      ],
+      "year": 1986,
+      "publisher": "The Lancet",
+      "doi": "10.1016/S0140-6736(86)90837-8",
+      "url": "https://doi.org/10.1016/S0140-6736(86)90837-8",
+      "document_type": "journal_article",
+      "topics": [
+        "sensor_reliability_signal_processing",
+        "monitoring_technologies"
+      ],
+      "key_findings": [
+        "Demonstrates that Pearson product-moment correlation (r) and linear regression p-values measure linear association rather than agreement and can approach r = 0.99 even when a new sensor carries severe systematic bias.",
+        "Introduces the difference-versus-mean plot quantifying systematic offset (Mean Bias = mean(y - x)) and 95% Limits of Agreement (LoA = Bias +/- 1.96 * SD_diff).",
+        "Highlights how proportional bias, heteroscedasticity across physiological ranges, and within-subject repeatability must be inspected before declaring two sensors interchangeable."
+      ],
+      "limitations": [
+        "Standard 1.96 * SD_diff assumes approximately Gaussian paired differences and independent observations; pooled 1 Hz time series require repeated-measures variance adjustment.",
+        "Does not define acceptable clinical tolerance bounds, which must be specified beforehand from engineering or domain requirements."
+      ],
+      "supports_features": [
+        "validation_protocol",
+        "hr_estimation",
+        "spo2_estimation",
+        "temperature_monitoring"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (The Lancet / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/bland1986statistical.md"
+    },
+    {
+      "id": "leys2013detecting",
+      "title": "Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median",
+      "authors": [
+        "Leys C",
+        "Ley C",
+        "Klein O",
+        "Bernard P",
+        "Licata L"
+      ],
+      "year": 2013,
+      "publisher": "Journal of Experimental Social Psychology",
+      "doi": "10.1016/j.jesp.2013.03.013",
+      "url": "https://doi.org/10.1016/j.jesp.2013.03.013",
+      "document_type": "journal_article",
+      "topics": [
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Sample mean and standard deviation have a 0% breakdown point: a single large sensor spike inflates SD and shifts the mean, masking true anomalies ('masking effect').",
+        "The sample median and scaled Median Absolute Deviation (s = 1.4826 * median(|x_i - median(x)|)) achieve the maximum theoretical 50% breakdown point while remaining consistent for Gaussian scale.",
+        "Recommends robust z-scores (x - median) / (1.4826 * MAD) with clearly pre-declared decision thresholds (such as 2.5 or 3.0) over mean +/- k * SD rules."
+      ],
+      "limitations": [
+        "In discrete or quantized telemetry (e.g., integer SpO2 % with tight normoxic clustering at 97-98%), raw MAD can collapse to zero ('implosion'), requiring a positive scale floor.",
+        "Assumes roughly symmetric baseline noise; strongly skewed distributions may benefit from asymmetric or directional MAD variants."
+      ],
+      "supports_features": [
+        "baseline_engine",
+        "alert_engine",
+        "signal_quality"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (J Exp Soc Psychol / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/leys2013detecting.md"
+    },
+    {
+      "id": "iglewicz1993detect",
+      "title": "How to Detect and Handle Outliers (ASQC Basic References in Quality Control, Vol. 16)",
+      "authors": [
+        "Iglewicz B",
+        "Hoaglin DC"
+      ],
+      "year": 1993,
+      "publisher": "ASQC Quality Press",
+      "doi": null,
+      "url": "https://asq.org/quality-press",
+      "document_type": "methodology_monograph",
+      "topics": [
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Formalizes the modified z-score M_i = 0.6745 * (x_i - median) / MAD ( algebraically identical to (x_i - median) / (1.4826 * MAD) ) for robust industrial and biomedical quality-control screening.",
+        "Establishes via Monte Carlo simulation that |M_i| > 3.5 provides a well-calibrated rejection rule for excluding extreme contaminants before updating reference distribution parameters.",
+        "Distinguishes outlier rejection during parameter estimation from real-time process-monitoring alarms so abnormal episodes do not corrupt reference baselines."
+      ],
+      "limitations": [
+        "Monte Carlo calibration of the 3.5 cut-off assumes independent identically distributed Gaussian core distributions.",
+        "Out-of-print statistical quality-control monograph without an open digital PDF (`download_url: null`)."
+      ],
+      "supports_features": [
+        "baseline_engine",
+        "alert_engine"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (ASQC Quality Press ISBN 978-0873892605)",
+      "notes_file": "knowledge_base/documents/notes/iglewicz1993detect.md"
+    },
+    {
+      "id": "page1954continuous",
+      "title": "Continuous inspection schemes",
+      "authors": [
+        "Page ES"
+      ],
+      "year": 1954,
+      "publisher": "Biometrika",
+      "doi": "10.1093/biomet/41.1-2.100",
+      "url": "https://doi.org/10.1093/biomet/41.1-2.100",
+      "document_type": "journal_article",
+      "topics": [
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Introduces cumulative sum (CUSUM) sequential inspection rules that accumulate persistent deviations above a reference slack value and reset to zero whenever evidence returns below threshold.",
+        "Proves that accumulating consecutive moderate shifts achieves dramatically shorter average run length (ARL) to true step changes while suppressing isolated single-sample noise spikes compared with memoryless Shewhart charts.",
+        "Establishes two-state decision schemes separating initial onset detection from sustained return-to-control clearing criteria."
+      ],
+      "limitations": [
+        "Classical log-likelihood CUSUM derivations assume independent observations; positively autocorrelated 1 Hz vital signs shorten false-alarm run lengths unless persistence timers account for physiological correlation.",
+        "Pure unbounded CUSUM accumulators can build deep inertia unless bounded or paired with explicit reset/hysteresis timers."
+      ],
+      "supports_features": [
+        "alert_engine",
+        "baseline_engine"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Biometrika / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/page1954continuous.md"
+    },
+    {
+      "id": "roberts1959control",
+      "title": "Control Chart Tests Based on Geometric Moving Averages",
+      "authors": [
+        "Roberts SW"
+      ],
+      "year": 1959,
+      "publisher": "Technometrics",
+      "doi": "10.1080/00401706.1959.10489860",
+      "url": "https://doi.org/10.1080/00401706.1959.10489860",
+      "document_type": "journal_article",
+      "topics": [
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Introduces the Exponentially Weighted Moving Average (EWMA / geometric moving average) Z_t = alpha * x_t + (1 - alpha) * Z_{t-1} for tracking slow drift in sequential measurements.",
+        "Demonstrates that small smoothing weights (e.g., alpha = 0.05-0.20) attenuate high-frequency measurement variance by alpha / (2 - alpha) while preserving O(1) memory and responsiveness to gradual mean shifts.",
+        "Contrasts low-alpha EWMA trend estimators (optimal for small gradual drift) with fast threshold rules (optimal for sudden large jumps)."
+      ],
+      "limitations": [
+        "Very small alpha values introduce phase lag ('inertia') if used directly for acute emergency alerting when the smoothed state starts on the opposite side of baseline.",
+        "Standard EWMA remains linear in x_t, so gross outliers must be pre-filtered or computed over robust epoch medians."
+      ],
+      "supports_features": [
+        "baseline_engine",
+        "activity_classification",
+        "motion_artefacts"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Technometrics / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/roberts1959control.md"
+    },
+    {
+      "id": "stahn2017increased",
+      "title": "Increased core body temperature in astronauts during long-duration space missions",
+      "authors": [
+        "Stahn AC",
+        "Werner A",
+        "Opatz O",
+        "Maggioni MA",
+        "Steinach M",
+        "Weller von Ahlefeld V",
+        "Moore A",
+        "Crucian BE",
+        "Smith SM",
+        "Zwart SR",
+        "Schlabs T",
+        "Mendt S",
+        "Trippel T",
+        "Koralewski E",
+        "Koch J",
+        "Chouker A",
+        "Reitz G",
+        "Shang P",
+        "Rocker L",
+        "Kirsch KA",
+        "Gunga HC"
+      ],
+      "year": 2017,
+      "publisher": "Scientific Reports",
+      "doi": "10.1038/s41598-017-15560-w",
+      "url": "https://doi.org/10.1038/s41598-017-15560-w",
+      "document_type": "journal_article",
+      "topics": [
+        "thermoregulation",
+        "long_duration_spaceflight",
+        "activity_exercise"
+      ],
+      "key_findings": [
+        "In 11 astronauts monitored over 6-month ISS missions using non-invasive dual-sensor heat-flux forehead probes, resting core body temperature rose progressively over 2.5 months to ~1 degC above pre-flight values ('space fever', ~38 degC at rest).",
+        "During in-flight submaximal cycle ergometry, core temperature rose faster and reached higher peaks (> 39-40 degC) than on Earth because microgravity eliminates natural buoyancy-driven convective air cooling and hampers sweat evaporation.",
+        "Elevated in-flight resting temperature correlated with persistent low-grade inflammatory markers (interleukin-1 receptor antagonist) and fluid/thermoregulatory shifts."
+      ],
+      "limitations": [
+        "Used a transcutaneous forehead zero-heat-flux / dual-sensor core-temperature estimator rather than invasive esophageal or ingestible telemetric pill sensors.",
+        "Cohort of 11 ISS astronauts exhibited marked inter-individual variation in time course and peak thermal elevation."
+      ],
+      "supports_features": [
+        "temperature_monitoring",
+        "baseline_engine",
+        "alert_engine",
+        "activity_classification",
+        "assistant_rag"
+      ],
+      "access": "open_access",
+      "license": "CC-BY-4.0",
+      "download_url": "https://www.nature.com/articles/s41598-017-15560-w.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Scientific Reports CC-BY-4.0 / PubMed PMID 29170507)",
+      "notes_file": "knowledge_base/documents/notes/stahn2017increased.md"
+    },
+    {
+      "id": "krauchi1994circadian",
+      "title": "Circadian rhythm of heat production, heart rate, and skin and core temperature under unmasking conditions in men",
+      "authors": [
+        "Krauchi K",
+        "Wirz-Justice A"
+      ],
+      "year": 1994,
+      "publisher": "American Journal of Physiology-Regulatory, Integrative and Comparative Physiology",
+      "doi": "10.1152/ajpregu.1994.267.3.R819",
+      "url": "https://doi.org/10.1152/ajpregu.1994.267.3.R819",
+      "document_type": "journal_article",
+      "topics": [
+        "thermoregulation",
+        "sleep_circadian"
+      ],
+      "key_findings": [
+        "Under strict constant-routine unmasking conditions, distal skin temperature (hands, wrists, feet) exhibits an endogenous circadian rhythm ~180 degrees out of phase with core rectal temperature.",
+        "Evening cutaneous vasodilation of distal arteriovenous anastomoses warms wrist/hand skin by 1-3 degC to dump body heat and initiate the nocturnal decline in core body temperature and sleep onset.",
+        "Distal wrist/hand skin temperature fluctuates over a much wider diurnal span (~29-35 degC) than core temperature (~0.8 degC amplitude) and responds rapidly to sympathetic vasoconstrictor tone."
+      ],
+      "limitations": [
+        "Conducted in 7 healthy young men under supine laboratory constant-routine conditions that intentionally removed normal ambient and activity fluctuations.",
+        "Did not evaluate microgravity cephalad fluid redistribution effects on distal cutaneous vasomotion."
+      ],
+      "supports_features": [
+        "temperature_monitoring",
+        "sleep_analysis",
+        "baseline_engine",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Am J Physiol / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/krauchi1994circadian.md"
+    },
+    {
+      "id": "taylor2014considerations",
+      "title": "Considerations for the measurement of core, skin and mean body temperatures",
+      "authors": [
+        "Taylor NAS",
+        "Tipton MJ",
+        "Kenny GP"
+      ],
+      "year": 2014,
+      "publisher": "Journal of Thermal Biology",
+      "doi": "10.1016/j.jtherbio.2014.10.006",
+      "url": "https://doi.org/10.1016/j.jtherbio.2014.10.006",
+      "document_type": "review",
+      "topics": [
+        "thermoregulation",
+        "sensor_reliability_signal_processing",
+        "monitoring_technologies"
+      ],
+      "key_findings": [
+        "Skin surface temperature represents a dynamic thermal equilibrium between subcutaneous blood perfusion, metabolic conduction, and ambient convective/radiative/evaporative exchange rather than an internal homeostatic set-point.",
+        "Single-site peripheral skin thermometry (such as the wrist) cannot reliably reconstruct deep core body temperature across changing ambient environments or exercise states without multi-site heat-flux modeling.",
+        "Sensor attachment pressure, backing-strap thermal insulation ('microclimate trapping'), and equilibration latency easily bias surface thermistor/IC readings by 0.5-1.5 degC if uncontrolled."
+      ],
+      "limitations": [
+        "Methodological terrestrial thermal-physiology review without direct spaceflight or liquid-cooling-garment EVA datasets.",
+        "Focuses on multi-site weighted mean skin formulas (4-15 sites) impractical for a single wrist-worn prototype."
+      ],
+      "supports_features": [
+        "temperature_monitoring",
+        "validation_protocol",
+        "signal_quality",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Journal of Thermal Biology / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/taylor2014considerations.md"
+    },
+    {
+      "id": "petersen2016exercise",
+      "title": "Exercise in space: the European Space Agency approach to in-flight exercise countermeasures for long-duration missions on ISS",
+      "authors": [
+        "Petersen N",
+        "Jaekel P",
+        "Rosenberger A",
+        "Weber T",
+        "Scott J",
+        "Castrucci F",
+        "Lambrecht G",
+        "Ploutz-Snyder L",
+        "Damann V",
+        "Kozlovskaya I",
+        "Mester J"
+      ],
+      "year": 2016,
+      "publisher": "Extreme Physiology & Medicine",
+      "doi": "10.1186/s13728-016-0050-4",
+      "url": "https://doi.org/10.1186/s13728-016-0050-4",
+      "document_type": "journal_article",
+      "topics": [
+        "activity_exercise",
+        "long_duration_spaceflight",
+        "microgravity_cardiovascular_adaptation"
+      ],
+      "key_findings": [
+        "ISS astronauts are scheduled for up to 2.5 hours/day (including setup/hygiene, ~60-90 min active training, 6 days/week) combining resistive training (ARED) and aerobic treadmill (T2) or cycle ergometry (CEVIS).",
+        "Individualized, progressive exercise prescriptions monitored via continuous heart-rate telemetry and device load logs substantially attenuate bone loss, muscle atrophy, and cardiovascular deconditioning in 6-month flights.",
+        "Adherence, equipment isolation constraints, and day-to-day crew scheduling conflicts require flexible reminder workflows and individualized physiological response tracking."
+      ],
+      "limitations": [
+        "Observational operational synthesis across 7 ESA astronauts rather than a randomized trial comparing countermeasure dosages.",
+        "Large vibration-isolated ISS exercise machines (ARED, T2, CEVIS) cannot fit inside smaller deep-space exploration capsules, requiring compact future hardware."
+      ],
+      "supports_features": [
+        "activity_classification",
+        "reminders",
+        "baseline_engine",
+        "hr_estimation",
+        "assistant_rag"
+      ],
+      "access": "open_access",
+      "license": "CC-BY-4.0",
+      "download_url": "https://extremephysiolmed.biomedcentral.com/counter/pdf/10.1186/s13728-016-0050-4.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Extreme Physiology & Medicine CC-BY-4.0 / PMC4969695)",
+      "notes_file": "knowledge_base/documents/notes/petersen2016exercise.md"
+    },
+    {
+      "id": "moore2014aerobic",
+      "title": "Peak exercise oxygen uptake during and following long-duration spaceflight",
+      "authors": [
+        "Moore AD Jr",
+        "Downs ME",
+        "Lee SMC",
+        "Feiveson AH",
+        "Knudsen P",
+        "Ploutz-Snyder L"
+      ],
+      "year": 2014,
+      "publisher": "Journal of Applied Physiology",
+      "doi": "10.1152/japplphysiol.01251.2013",
+      "url": "https://doi.org/10.1152/japplphysiol.01251.2013",
+      "document_type": "journal_article",
+      "topics": [
+        "activity_exercise",
+        "spaceflight_cardiovascular",
+        "long_duration_spaceflight"
+      ],
+      "key_findings": [
+        "Across 14 ISS astronauts (9 men, 5 women), mean peak oxygen uptake (VO2peak) fell by ~17% early in flight (flight day 15) and remained ~10-15% below pre-flight values despite routine exercise countermeasures.",
+        "Heart rate at equivalent submaximal cycle workloads was significantly elevated in flight and early post-flight relative to pre-flight testing, while peak heart rate remained unchanged.",
+        "Astronauts with higher pre-flight VO2peak experienced larger absolute losses unless matched by high-intensity in-flight aerobic training."
+      ],
+      "limitations": [
+        "Cycle-ergometer metabolic gas tests were performed periodically (~monthly) on 14 crewmembers across evolving ISS countermeasure hardware.",
+        "Submaximal heart-rate-to-VO2 linear extrapolations exhibit higher error in flight when resting and submaximal HR shift asynchronously."
+      ],
+      "supports_features": [
+        "baseline_engine",
+        "hr_estimation",
+        "activity_classification",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (PubMed PMID 24970852 / J Appl Physiol DOI)",
+      "notes_file": "knowledge_base/documents/notes/moore2014aerobic.md"
+    },
+    {
+      "id": "mannini2010machine",
+      "title": "Machine Learning Methods for Classifying Human Physical Activity from On-Body Accelerometers",
+      "authors": [
+        "Mannini A",
+        "Sabatini AM"
+      ],
+      "year": 2010,
+      "publisher": "Sensors",
+      "doi": "10.3390/s100201154",
+      "url": "https://doi.org/10.3390/s100201154",
+      "document_type": "journal_article",
+      "topics": [
+        "activity_exercise",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Reviews and benchmarks short-window time- and frequency-domain accelerometry features separating quasi-static gravitational components from dynamic body-movement acceleration (via low-pass/high-pass filtering around 0.25-0.5 Hz).",
+        "Demonstrates that window lengths of 1-4 seconds capture rapid postural and ambulatory transitions with minimal latency while providing stable dynamic-energy features.",
+        "Highlights that single-wrist accelerometer placement confuses stationary upper-limb hand tasks with light ambulation unless rotational/intensity features and honest confusion-matrix metrics are used."
+      ],
+      "limitations": [
+        "Supervised multi-sensor classifiers trained on 1 g terrestrial postures (lying, sitting, standing, stair climbing) fail in microgravity if they rely on static gravity-vector tilt angles.",
+        "Evaluated on 13-20 healthy terrestrial adults under scripted laboratory activities."
+      ],
+      "supports_features": [
+        "activity_classification",
+        "motion_artefacts",
+        "validation_protocol"
+      ],
+      "access": "open_access",
+      "license": "CC-BY-4.0",
+      "download_url": "https://www.mdpi.com/1424-8220/10/2/1154/pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Sensors MDPI CC-BY / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/mannini2010machine.md"
+    },
+    {
+      "id": "bourke2007evaluation",
+      "title": "Evaluation of a threshold-based tri-axial accelerometer fall detection algorithm",
+      "authors": [
+        "Bourke AK",
+        "O'Brien JV",
+        "Lyons GM"
+      ],
+      "year": 2007,
+      "publisher": "Gait & Posture",
+      "doi": "10.1016/j.gaitpost.2006.09.012",
+      "url": "https://doi.org/10.1016/j.gaitpost.2006.09.012",
+      "document_type": "journal_article",
+      "topics": [
+        "activity_exercise",
+        "space_medicine_emergency",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Evaluated resultant vector-magnitude acceleration thresholds (|a| = sqrt(ax^2 + ay^2 + az^2)) across simulated falls (forward, backward, lateral) in young subjects and normal activities of daily living (ADL) in older adults.",
+        "Upper peak impact thresholds (~2.7-3.5 g resultant magnitude) captured high-energy impacts, but single-stage peak-only thresholds suffered false positives during vigorous daily movements unless paired with post-impact state verification.",
+        "Combining peak impact detection with post-impact immobility/lying verification dramatically reduces false-alarm rates during vigorous non-fall activities."
+      ],
+      "limitations": [
+        "Trunk/thigh accelerometer placement experiences lower peak jerk than wrist placement, where normal hand clapping or tool impacts frequently exceed 3 g.",
+        "Simulated falls onto crash mats in healthy young volunteers differ biomechanically from genuine syncope or microgravity module collisions."
+      ],
+      "supports_features": [
+        "fall_detection",
+        "alert_engine",
+        "sos_system"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Gait & Posture / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/bourke2007evaluation.md"
+    },
+    {
+      "id": "vanhees2013separating",
+      "title": "Separating Movement and Gravity Components in an Acceleration Signal and Implications for the Assessment of Human Daily Physical Activity",
+      "authors": [
+        "van Hees VT",
+        "Gorzelniak L",
+        "Dean Leon EC",
+        "Eder M",
+        "Pias M",
+        "Taherian S",
+        "Ekelund U",
+        "Renstrom F",
+        "Franks PW",
+        "Horsch A",
+        "Brage S"
+      ],
+      "year": 2013,
+      "publisher": "PLoS ONE",
+      "doi": "10.1371/journal.pone.0061691",
+      "url": "https://doi.org/10.1371/journal.pone.0061691",
+      "document_type": "journal_article",
+      "topics": [
+        "activity_exercise",
+        "sensor_reliability_signal_processing"
+      ],
+      "key_findings": [
+        "Formalizes the Euclidean Norm Minus One (ENMO = max(0, sqrt(ax^2 + ay^2 + az^2) - 1 g)) and frequency-filtered vector-magnitude metrics (HFEN) for wrist-worn raw tri-axial accelerometry in milli-g (mg) units.",
+        "Demonstrates that subtracting the quasi-static gravitational norm from the 3D vector magnitude removes rotational orientation sensitivity without requiring heavy 3-axis gyroscope attitude fusion.",
+        "Establishes practical wrist acceleration intensity regimes in mg units separating sedentary rest (< ~30-45 mg) from light (< ~100 mg), moderate (~100-300+ mg), and vigorous (> 300-400 mg) human movement."
+      ],
+      "limitations": [
+        "Standard terrestrial ENMO hard-codes `1 g` subtraction (`||a| - 1 g|`), which breaks in microgravity (`0 g`), lunar (`0.16 g`), or Martian (`0.38 g`) gravity unless `1 g` is replaced by a dynamically tracked local static reference `g_est`.",
+        "Residual MEMS accelerometer gain/offset miscalibration introduces a small non-zero floor at rest if uncompensated."
+      ],
+      "supports_features": [
+        "activity_classification",
+        "motion_artefacts",
+        "fall_detection"
+      ],
+      "access": "open_access",
+      "license": "CC-BY-4.0",
+      "download_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0061691&type=printable",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (PLoS ONE CC-BY / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/vanhees2013separating.md"
+    },
+    {
+      "id": "barger2014prevalence",
+      "title": "Prevalence of sleep deficiency and use of hypnotic drugs in astronauts before, during, and after spaceflight: an observational study",
+      "authors": [
+        "Barger LK",
+        "Flynn-Evans EE",
+        "Kubey A",
+        "Walsh L",
+        "Ronda JM",
+        "Wang W",
+        "Wright KP Jr",
+        "Czeisler CA"
+      ],
+      "year": 2014,
+      "publisher": "The Lancet Neurology",
+      "doi": "10.1016/S1474-4422(14)70122-X",
+      "url": "https://doi.org/10.1016/S1474-4422(14)70122-X",
+      "document_type": "journal_article",
+      "topics": [
+        "sleep_circadian",
+        "long_duration_spaceflight",
+        "activity_exercise"
+      ],
+      "key_findings": [
+        "Across > 4,000 nights recorded via wrist actigraphy and sleep logs in 85 astronauts (64 Shuttle, 21 ISS), average in-flight sleep duration was only ~6.0 hours despite 8.5-hour scheduled sleep windows.",
+        "Approximately 75-78% of crewmembers used sleep-promoting hypnotic medications (such as zolpidem or zaleplon) during spaceflight, sometimes taking two doses in a single night before high-stakes operational tasks.",
+        "Wrist actigraphy reliably quantified sleep-opportunity rest bouts and nocturnal awakenings across months of orbital flight with minimal crew burden."
+      ],
+      "limitations": [
+        "Wrist actigraphy infers sleep from sustained motor quiescence and tends to overestimate sleep efficiency during quiet wakefulness compared with polysomnography.",
+        "Observational design could not isolate ambient cabin noise, CO2, thermal discomfort, or slam-shift schedules individually."
+      ],
+      "supports_features": [
+        "sleep_analysis",
+        "reminders",
+        "activity_classification",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (PubMed PMID 25127232 / Lancet Neurology DOI)",
+      "notes_file": "knowledge_base/documents/notes/barger2014prevalence.md"
+    },
+    {
+      "id": "flynnevans2016circadian",
+      "title": "Circadian misalignment affects sleep and medication use before and during spaceflight",
+      "authors": [
+        "Flynn-Evans EE",
+        "Barger LK",
+        "Kubey AA",
+        "Sullivan JP",
+        "Czeisler CA"
+      ],
+      "year": 2016,
+      "publisher": "npj Microgravity",
+      "doi": "10.1038/npjmgrav.2015.19",
+      "url": "https://doi.org/10.1038/npjmgrav.2015.19",
+      "document_type": "journal_article",
+      "topics": [
+        "sleep_circadian",
+        "thermoregulation",
+        "long_duration_spaceflight"
+      ],
+      "key_findings": [
+        "Evaluated circadian phase in 21 ISS astronauts across 3,248 mission days by fitting rhythmic models to continuous wrist actigraphy and ankle/wrist skin-temperature recordings.",
+        "Circadian misalignment occurred on ~19% of in-flight days (frequently triggered by vehicle dockings, EVAs, and schedule shifts), cutting total sleep by ~0.5-1.0 hours and significantly increasing hypnotic medication use.",
+        "Demonstrated that continuous peripheral skin-temperature rhythms alongside wrist actigraphy provide a practical non-invasive marker of circadian alignment aboard the ISS."
+      ],
+      "limitations": [
+        "Peripheral skin-temperature circadian phase estimation is partially masked by exercise bouts, cabin temperature shifts, and clothing layers.",
+        "Sample of 21 ISS astronauts pre-dated newer solid-state tunable LED circadian lighting retrofits on the station."
+      ],
+      "supports_features": [
+        "sleep_analysis",
+        "temperature_monitoring",
+        "reminders",
+        "assistant_rag"
+      ],
+      "access": "open_access",
+      "license": "CC-BY-4.0",
+      "download_url": "https://www.nature.com/articles/npjmgrav201519.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (npj Microgravity CC-BY-4.0 / PubMed PMID 28649635)",
+      "notes_file": "knowledge_base/documents/notes/flynnevans2016circadian.md"
+    },
+    {
+      "id": "patel2020red",
+      "title": "Red risks for a journey to the red planet: The highest priority human health risks for a mission to Mars",
+      "authors": [
+        "Patel ZS",
+        "Brunstetter TJ",
+        "Tarver WJ",
+        "Whitmire AM",
+        "Zwart SR",
+        "Smith SM",
+        "Huff JL"
+      ],
+      "year": 2020,
+      "publisher": "npj Microgravity",
+      "doi": "10.1038/s41526-020-00124-6",
+      "url": "https://doi.org/10.1038/s41526-020-00124-6",
+      "document_type": "review",
+      "topics": [
+        "long_duration_spaceflight",
+        "space_medicine_emergency",
+        "radiation_health"
+      ],
+      "key_findings": [
+        "Synthesizes NASA Human Research Program's highest-priority ('Red') health risks for multi-year Mars exploration: space radiation, Spaceflight-Associated Neuro-ocular Syndrome (SANS), behavioral/cognitive/sleep decline, and inadequate food/nutrition.",
+        "Highlights that up to 22-minute one-way Earth-Mars communication latency and multi-week solar-conjunction blackouts eliminate real-time ground flight-surgeon supervision, mandating autonomous onboard crew medical decision support.",
+        "Emphasizes integrated multi-system monitoring because physiological stressors (radiation, fluid shifts, sleep loss, CO2, isolation) interact synergistically over 1,000-day missions."
+      ],
+      "limitations": [
+        "High-level programmatic risk-matrix synthesis from NASA's Human System Risk Board rather than new primary physiological trial data.",
+        "Risk ratings evolve periodically as NASA updates countermeasure evidence packages."
+      ],
+      "supports_features": [
+        "alert_engine",
+        "assistant_rag",
+        "sos_system",
+        "reminders"
+      ],
+      "access": "open_access",
+      "license": "CC-BY-4.0",
+      "download_url": "https://www.nature.com/articles/s41526-020-00124-6.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (npj Microgravity CC-BY-4.0 / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/patel2020red.md"
+    },
+    {
+      "id": "afshinnekoo2020fundamental",
+      "title": "Fundamental Biological Features of Spaceflight: Advancing the Field to Enable Deep-Space Exploration",
+      "authors": [
+        "Afshinnekoo E",
+        "Scott RT",
+        "MacKay MJ",
+        "Pariset E",
+        "Cekanaviciute E",
+        "Barker R",
+        "Gilroy S",
+        "Hassane D",
+        "Smith SM",
+        "Zwart SR",
+        "Nelman-Gonzalez M",
+        "Crucian BE",
+        "Ponomarev SA",
+        "Orlov OI",
+        "Shiba D",
+        "Muratani M",
+        "Yamamoto M",
+        "Richards SE",
+        "Vaishampayan PA",
+        "Meydan C",
+        "Foox J",
+        "Myrrhe J",
+        "Istasse E",
+        "Singh N",
+        "Venkateswaran K",
+        "Keune JA",
+        "Ray HE",
+        "Basner M",
+        "Miller J",
+        "Vitaterna MH",
+        "Taylor DM",
+        "Wallace D",
+        "Rubins K",
+        "Bailey SM",
+        "Grabham P",
+        "Costes SV",
+        "Mason CE",
+        "Beheshti A"
+      ],
+      "year": 2020,
+      "publisher": "Cell",
+      "doi": "10.1016/j.cell.2020.10.050",
+      "url": "https://doi.org/10.1016/j.cell.2020.10.050",
+      "document_type": "review",
+      "topics": [
+        "long_duration_spaceflight",
+        "radiation_health",
+        "monitoring_technologies"
+      ],
+      "key_findings": [
+        "Defines six fundamental molecular and systemic hallmarks of spaceflight biology: oxidative stress, DNA damage, mitochondrial dysregulation, epigenetic/gene-regulation shifts, telomere length dynamics, and microbiome alterations.",
+        "Connects these cellular hallmarks to macro-physiological deconditioning across cardiovascular, musculoskeletal, immune, neuro-ocular, and circadian systems.",
+        "Advocates continuous, minimally invasive wearable biosensing paired with longitudinal individual baselines and onboard AI analytics to enable autonomous deep-space health management."
+      ],
+      "limitations": [
+        "Integrates multi-species omics (rodent, cell culture, GeneLab) with small human astronaut cohorts where sample-return processing delays can confound acute biomarkers.",
+        "Wearable macro-vitals (HR, SpO2, skin temp, accelerometry) capture systemic downstream manifestations rather than direct molecular/mitochondrial assays."
+      ],
+      "supports_features": [
+        "baseline_engine",
+        "assistant_rag",
+        "alert_engine"
+      ],
+      "access": "open_access",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Cell / PubMed / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/afshinnekoo2020fundamental.md"
+    },
+    {
+      "id": "nasa_std_3001_vol1",
+      "title": "NASA-STD-3001, Volume 1, Revision C: NASA Space Flight Human-System Standard, Volume 1: Crew Health",
+      "authors": [
+        "NASA Office of the Chief Health and Medical Officer"
+      ],
+      "year": 2023,
+      "publisher": "National Aeronautics and Space Administration",
+      "doi": null,
+      "url": "https://www.nasa.gov/ochmo/health-operations-and-oversight/hms-standards/",
+      "document_type": "technical_standard",
+      "topics": [
+        "space_medicine_emergency",
+        "long_duration_spaceflight",
+        "activity_exercise",
+        "radiation_health"
+      ],
+      "key_findings": [
+        "Establishes mandatory agency-level crew health standards spanning pre-flight, in-flight, and post-flight medical care levels (Levels of Care I-V), physiological monitoring, aerobic/resistive exercise countermeasures, circadian/sleep scheduling, and radiation ALARA limits.",
+        "Requires autonomous crew-accessible medical monitoring, caution/warning alerting, emergency communication pathways, and medical data privacy/role-based governance proportional to mission duration and evacuation distance.",
+        "Mandates structured circadian protection (scheduled sleep/wake windows, fatigue management) and continuous medical officer oversight of physiological trend shifts."
+      ],
+      "limitations": [
+        "Defines system-level functional and human-health performance requirements rather than IC-level circuit or firmware implementation recipes.",
+        "Operational medical-kit diagnostic equipment specified for Exploration Level of Care V exceeds wrist-wearable sensor scope."
+      ],
+      "supports_features": [
+        "alert_engine",
+        "sos_system",
+        "reminders",
+        "baseline_engine",
+        "sleep_analysis",
+        "assistant_rag"
+      ],
+      "access": "public_domain",
+      "license": "US-Gov-public-domain",
+      "download_url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B/2023-09-15-NASA-STD-3001-Vol-1-Rev-C-Final.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (NASA OCHMO / standards.nasa.gov Rev C 2023-09-15)",
+      "notes_file": "knowledge_base/documents/notes/nasa_std_3001_vol1.md"
+    },
+    {
+      "id": "summers2005emergencies",
+      "title": "Emergencies in space",
+      "authors": [
+        "Summers RL",
+        "Johnston SL",
+        "Marshburn TH",
+        "Williams DR"
+      ],
+      "year": 2005,
+      "publisher": "Annals of Emergency Medicine",
+      "doi": "10.1016/j.annemergmed.2005.02.010",
+      "url": "https://doi.org/10.1016/j.annemergmed.2005.02.010",
+      "document_type": "review",
+      "topics": [
+        "space_medicine_emergency",
+        "spaceflight_cardiovascular",
+        "spo2_monitoring"
+      ],
+      "key_findings": [
+        "Catalogs acute medical and environmental emergencies encountered or anticipated in human spaceflight, including toxic inhalation (hydrazine, ammonia, pyrolysis smoke), decompression sickness / cabin depressurization, trauma/burns, cardiac arrhythmias, and syncope.",
+        "Highlights unique microgravity resuscitation constraints: caregiver restraint requirements during CPR, altered fluid/air distribution, noisy cabin auscultation failure, and severe mass/power/bandwidth limits on diagnostic gear.",
+        "Stresses rapid crew alerting, continuous vital-sign trend visibility (HR, SpO2, temperature), and concise checklist-guided triage procedures accessible by cross-trained crew medical officers."
+      ],
+      "limitations": [
+        "Narrative space-emergency medicine review based on historical Apollo, Skylab, Mir, Shuttle, and early ISS operational experience.",
+        "Actual incidence of life-threatening in-flight emergencies remains statistically small due to stringent pre-flight astronaut medical screening."
+      ],
+      "supports_features": [
+        "sos_system",
+        "alert_engine",
+        "spo2_estimation",
+        "hr_estimation",
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Annals of Emergency Medicine / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/summers2005emergencies.md"
+    },
+    {
+      "id": "garcia2015comprehensive",
+      "title": "A Comprehensive Survey on Safe Reinforcement Learning",
+      "authors": [
+        "Garcia J",
+        "Fernandez F"
+      ],
+      "year": 2015,
+      "publisher": "Journal of Machine Learning Research",
+      "doi": null,
+      "url": "https://jmlr.org/papers/v16/garcia15a.html",
+      "document_type": "review",
+      "topics": [
+        "sensor_reliability_signal_processing",
+        "space_medicine_emergency"
+      ],
+      "key_findings": [
+        "Categorizes Safe Reinforcement Learning into optimization-criterion transformations (worst-case, risk-sensitive variance penalties, constrained MDPs) and exploration-process modifications (external teacher knowledge, safety shields, risk-directed exploration).",
+        "Demonstrates that unconstrained trial-and-error RL exploration is fundamentally unsafe in physical or medical domains where visiting hazardous policy actions (e.g., suppressing a life-safety alarm) causes unacceptable harm.",
+        "Advocates hard deterministic safety shields, offline simulation evaluation, and human-approved policy deployment whenever RL optimizes operational parameters such as alarm fatigue vs latency."
+      ],
+      "limitations": [
+        "Foundational algorithmic survey predating modern deep distributional offline RL methods, though its taxonomy of constrained MDPs and safety shields remains canonical.",
+        "Simulated MDP reward misspecification can still yield gaming behavior if deployed without hard invariant bounds."
+      ],
+      "supports_features": [
+        "rl_research",
+        "alert_engine"
+      ],
+      "access": "open_access",
+      "license": "CC-BY-4.0",
+      "download_url": "https://www.jmlr.org/papers/volume16/garcia15a/garcia15a.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (JMLR Vol 16 open-access proceedings)",
+      "notes_file": "knowledge_base/documents/notes/garcia2015comprehensive.md"
+    },
+    {
+      "id": "lewis2020rag",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "authors": [
+        "Lewis P",
+        "Perez E",
+        "Piktus A",
+        "Petroni F",
+        "Karpukhin V",
+        "Goyal N",
+        "Kuttler H",
+        "Lewis M",
+        "Yih WT",
+        "Rocktaschel T",
+        "Riedel S",
+        "Kiela D"
+      ],
+      "year": 2020,
+      "publisher": "Advances in Neural Information Processing Systems (NeurIPS 33)",
+      "doi": null,
+      "url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f78311bcdee247938046b-Abstract.html",
+      "document_type": "conference_paper",
+      "topics": [
+        "monitoring_technologies",
+        "space_medicine_emergency"
+      ],
+      "key_findings": [
+        "Combines parametric neural language models with non-parametric dense vector retrieval over an explicit document index so generation is conditioned directly on retrieved factual passages.",
+        "Substantially reduces factual hallucination and improves specificity compared with closed-book parametric LLMs while providing explicit provenance citations to retrieved source documents.",
+        "Allows the domain knowledge index to be audited, updated, or corrected instantly without retraining or fine-tuning LLM weights."
+      ],
+      "limitations": [
+        "Generation faithfulness remains bounded by retrieval recall and prompt grounding: if unverified documents enter the vector store or numeric telemetry is guessed by the LLM, hallucinations can still occur.",
+        "Evaluated originally on open-domain Wikipedia benchmarks rather than safety-critical biomedical sensor telemetry."
+      ],
+      "supports_features": [
+        "assistant_rag"
+      ],
+      "access": "open_access",
+      "license": "publisher",
+      "download_url": "https://proceedings.neurips.cc/paper/2020/file/6b493230205f78311bcdee247938046b-Paper.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (NeurIPS 2020 official proceedings)",
+      "notes_file": "knowledge_base/documents/notes/lewis2020rag.md"
+    },
+    {
+      "id": "cucinotta2006cancer",
+      "title": "Cancer risk from exposure to galactic cosmic rays: implications for space exploration by human beings",
+      "authors": [
+        "Cucinotta FA",
+        "Durante M"
+      ],
+      "year": 2006,
+      "publisher": "The Lancet Oncology",
+      "doi": "10.1016/S1470-2045(06)70695-7",
+      "url": "https://doi.org/10.1016/S1470-2045(06)70695-7",
+      "document_type": "review",
+      "topics": [
+        "radiation_health",
+        "long_duration_spaceflight",
+        "space_medicine_emergency"
+      ],
+      "key_findings": [
+        "Galactic cosmic rays (GCR)—especially high-atomic-number, high-energy (HZE) heavy ions such as 56Fe—produce dense ionization tracks causing complex, clustered DNA double-strand breaks qualitatively distinct from terrestrial X-rays or gamma rays.",
+        "Uncertainties in heavy-ion radiation quality factors produce wide confidence intervals (300-600%) around projected fatal cancer risk for a ~1,000-day Mars mission, potentially exceeding NASA career 3% Risk of Exposure-Induced Death (REID) limits.",
+        "Conventional passive aluminum spacecraft hulls produce secondary neutron and nuclear fragmentation showers against GCR, whereas acute Solar Particle Events (SPEs) can cause prodromal radiation sickness unless crew shelter rapidly."
+      ],
+      "limitations": [
+        "Human cancer risk projections rely on scaling atomic-bomb survivor low-LET gamma epidemiology via animal/cellular HZE quality factors due to lack of large deep-space human cohorts.",
+        "Focuses primarily on stochastic carcinogenesis rather than acute non-cancer cardiovascular or CNS outcomes."
+      ],
+      "supports_features": [
+        "assistant_rag",
+        "alert_engine",
+        "reminders"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (The Lancet Oncology / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/cucinotta2006cancer.md"
+    },
+    {
+      "id": "delp2016apollo",
+      "title": "Apollo Lunar Astronauts Show Higher Cardiovascular Disease Mortality: Possible Deep Space Radiation Effects on the Vascular Endothelium",
+      "authors": [
+        "Delp MD",
+        "Charvat JM",
+        "Limoli CL",
+        "Globus RK",
+        "Ghosh P"
+      ],
+      "year": 2016,
+      "publisher": "Scientific Reports",
+      "doi": "10.1038/srep29901",
+      "url": "https://doi.org/10.1038/srep29901",
+      "document_type": "journal_article",
+      "topics": [
+        "radiation_health",
+        "spaceflight_cardiovascular",
+        "long_duration_spaceflight"
+      ],
+      "key_findings": [
+        "Reported higher proportional mortality from cardiovascular disease among deceased Apollo lunar astronauts (43%, 3 of 7 deaths) compared with non-flight astronauts (9%) and low-Earth-orbit astronauts (11%).",
+        "Companion mouse experiments comparing 6-month hindlimb unloading and total-body 56Fe heavy-ion irradiation showed sustained endothelium-dependent vasodilatory impairment at 6-7 months post-irradiation primarily in the irradiated groups.",
+        "Hypothesized that deep-space HZE radiation beyond Earth's magnetosphere induces persistent xanthine-oxidase-mediated vascular endothelial dysfunction."
+      ],
+      "limitations": [
+        "Critically small human denominator (only 7 deceased Apollo lunar astronauts out of 24 total lunar crew, with 3 CVD deaths) makes proportional mortality highly unstable and vulnerable to healthy-worker/age confounding.",
+        "Companion mouse irradiation used acute high-dose-rate 56Fe beams (0.8-1 Gy) far exceeding actual 6-12 day Apollo mission radiation doses (~4-14 mGy)."
+      ],
+      "supports_features": [
+        "assistant_rag"
+      ],
+      "access": "open_access",
+      "license": "CC-BY-4.0",
+      "download_url": "https://www.nature.com/articles/srep29901.pdf",
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Scientific Reports CC-BY-4.0 / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/delp2016apollo.md"
+    },
+    {
+      "id": "cucinotta2016no",
+      "title": "No evidence for an increase in circulatory disease mortality in astronauts following space radiation exposures",
+      "authors": [
+        "Cucinotta FA",
+        "Hamada N",
+        "Little MP"
+      ],
+      "year": 2016,
+      "publisher": "Life Sciences in Space Research",
+      "doi": "10.1016/j.lssr.2016.08.002",
+      "url": "https://doi.org/10.1016/j.lssr.2016.08.002",
+      "document_type": "journal_article",
+      "topics": [
+        "radiation_health",
+        "spaceflight_cardiovascular"
+      ],
+      "key_findings": [
+        "Re-analyzed astronaut circulatory-disease mortality critique of Delp et al. (2016), demonstrating that comparing raw proportional mortality ratios without age adjustment across groups with markedly different attained ages introduces severe statistical bias.",
+        "Showed that Apollo astronauts had substantially lower overall and cardiovascular standardized mortality ratios (SMR << 1) than the age-matched U.S. population and older average ages at death than comparison astronaut cohorts.",
+        "Noted that Apollo lunar absorbed radiation doses (~0.4-1.4 cGy over 6-12 days) were two orders of magnitude below established radiobiological thresholds (~0.5 Gy) associated with excess circulatory disease in terrestrial cohorts."
+      ],
+      "limitations": [
+        "Does not rule out genuine degenerative cardiovascular risk during future 1,000-day Mars missions where cumulative GCR/SPE doses (~0.4-1.0 Sv) will be ~50-100x higher than short Apollo flights.",
+        "Statistical power across all historical deep-space human flights remains intrinsically limited by the total denominator of 24 Apollo lunar crewmembers."
+      ],
+      "supports_features": [
+        "assistant_rag"
+      ],
+      "access": "paywalled",
+      "license": "publisher",
+      "download_url": null,
+      "verification_status": "verified",
+      "verified_by": "web search 2026-12-10 (Life Sciences in Space Research / Crossref DOI)",
+      "notes_file": "knowledge_base/documents/notes/cucinotta2016no.md"
+    }
+  ]
+}

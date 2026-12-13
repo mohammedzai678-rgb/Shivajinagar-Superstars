@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "HW-2 Crew Companion",
+  "short_name": "Crew Companion",
+  "description": "Offline-ready health and mission companion for HW-2 crew.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1118",
+  "theme_color": "#0b1118",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
